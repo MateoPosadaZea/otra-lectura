@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026-10-15-radar-d1@otralectura.co
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
 SUMMARY:Votar el proyecto del alcalde que autoriza crear la Empresa Oficial
   de Servicios Públicos…
 DESCRIPTION:Concejo Distrital de Cartagena: Votar el proyecto del alcalde q
