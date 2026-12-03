@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Otra lectura//Lo que viene//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-03-radar-v1@otralectura.co
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:La NOAA\, la agencia del océano y la atmósfera de Estados Unidos\
+ , publica su diagnóstico…
+DESCRIPTION:Centro de Predicción Climática de la NOAA: La NOAA\, la agenc
+ ia del océano y la atmósfera de Estados Unidos\, publica su diagnóstico
+  mensual de El Niño.\n\nLo contamos en Otra lectura\, «El calentamiento 
+ hizo seis veces más probable un Niño como este»: https://otralectura.co
+ /ediciones/2026-12-03-radar.html
+URL:https://otralectura.co/ediciones/2026-12-03-radar.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:La NOAA\, la agencia del océano y la atmósfera de Estados Uni
+ dos\, publica su diagnóstico…
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
