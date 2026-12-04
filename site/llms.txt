@@ -13,6 +13,8 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 
 ## Ediciones
 
+- [La semana: de un pescador danés a los jefes de los ríos chinos](https://otralectura.co/ediciones/2026-12-04-semana.html): 4 de diciembre de 2026.
+- [China le puso un jefe a cada río y el agua mejoró](https://otralectura.co/ediciones/2026-12-04-radar.html): 4 de diciembre de 2026.
 - [El calentamiento hizo seis veces más probable un Niño como este](https://otralectura.co/ediciones/2026-12-03-radar.html): 3 de diciembre de 2026.
 - [Un Nobel explicó cómo oímos; los graves quizá no siguen su mapa](https://otralectura.co/ediciones/2026-12-02-radar.html): 2 de diciembre de 2026.
 - [El asteroide que golpeó la NASA quedó aplanado y dando tumbos](https://otralectura.co/ediciones/2026-12-01-radar.html): 1 de diciembre de 2026.
@@ -171,3 +173,8 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 - [Trece años mirando jaguares en Brasil: no siempre viven solos](https://otralectura.co/temas/jaguares-vida-social.html)
 - [Un barco de Kublai Kan hundido en 1281 guardaba dados y fichas](https://otralectura.co/temas/flota-kublai-kan-dados-takashima.html)
 - [Movieron un ascensor y mandaron una palabra a través de una pared](https://otralectura.co/temas/mensaje-gravedad-ascensor.html)
+- [Un pescador de hace 6.000 años vivió la llegada de la agricultura](https://otralectura.co/temas/hombre-de-rodhals-agricultura.html)
+- [El asteroide que golpeó la NASA quedó aplanado y dando tumbos](https://otralectura.co/temas/hera-dimorphos-crater-dart.html)
+- [Un Nobel explicó cómo oímos; los graves quizá no siguen su mapa](https://otralectura.co/temas/oido-graves-coclea.html)
+- [El calentamiento hizo seis veces más probable un Niño como este](https://otralectura.co/temas/el-nino-record-calentamiento.html)
+- [China le puso un jefe a cada río y el agua mejoró](https://otralectura.co/temas/jefes-de-rio-china-agua.html)
