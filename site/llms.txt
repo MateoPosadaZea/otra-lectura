@@ -13,6 +13,7 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 
 ## Ediciones
 
+- [Lo que pasó esta semana · 30 de noviembre al 5 de diciembre](https://otralectura.co/ediciones/2026-12-06-radar.html): 6 de diciembre de 2026.
 - [Imaginemos: un responsable por cada río y plantas pagadas por agua limpia](https://otralectura.co/ediciones/2026-12-05-imaginemos-rios.html): 5 de diciembre de 2026.
 - [La semana: de un pescador danés a los jefes de los ríos chinos](https://otralectura.co/ediciones/2026-12-04-semana.html): 4 de diciembre de 2026.
 - [China le puso un jefe a cada río y el agua mejoró](https://otralectura.co/ediciones/2026-12-04-radar.html): 4 de diciembre de 2026.
@@ -179,3 +180,4 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 - [Un Nobel explicó cómo oímos; los graves quizá no siguen su mapa](https://otralectura.co/temas/oido-graves-coclea.html)
 - [El calentamiento hizo seis veces más probable un Niño como este](https://otralectura.co/temas/el-nino-record-calentamiento.html)
 - [China le puso un jefe a cada río y el agua mejoró](https://otralectura.co/temas/jefes-de-rio-china-agua.html)
+- [Imaginemos: un responsable por cada río y plantas pagadas por agua limpia](https://otralectura.co/temas/imaginemos-rios.html)
