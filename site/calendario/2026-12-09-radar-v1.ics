@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Otra lectura//Lo que viene//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-09-radar-v1@otralectura.co
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Día Mundial del Paludismo\, que la OMS conmemora cada 25 de abril.
+DESCRIPTION:Organización Mundial de la Salud: Día Mundial del Paludismo\,
+  que la OMS conmemora cada 25 de abril.\n\nLo contamos en Otra lectura\, 
+ «La malaria sube con el dinero de 2015\, y Surinam muestra una salida»: 
+ https://otralectura.co/ediciones/2026-12-09-radar.html
+URL:https://otralectura.co/ediciones/2026-12-09-radar.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día Mundial del Paludismo\, que la OMS conmemora cada 25 de ab
+ ril.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
