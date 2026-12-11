@@ -13,6 +13,8 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 
 ## Ediciones
 
+- [La semana: de un comal maya a los cuatro velocirraptores](https://otralectura.co/ediciones/2026-12-11-semana.html): 11 de diciembre de 2026.
+- [El velocirraptor era cuatro dinosaurios, y el de las plumas era otro](https://otralectura.co/ediciones/2026-12-11-radar.html): 11 de diciembre de 2026.
 - [Un año del veto australiano a las redes: la mayoría sigue conectada](https://otralectura.co/ediciones/2026-12-10-radar.html): 10 de diciembre de 2026.
 - [La malaria sube con el dinero de 2015, y Surinam muestra una salida](https://otralectura.co/ediciones/2026-12-09-radar.html): 9 de diciembre de 2026.
 - [Un espejo de satélite espía tomó las primeras fotos del telescopio Roman](https://otralectura.co/ediciones/2026-12-08-radar.html): 8 de diciembre de 2026.
@@ -185,3 +187,8 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 - [El calentamiento hizo seis veces más probable un Niño como este](https://otralectura.co/temas/el-nino-record-calentamiento.html)
 - [China le puso un jefe a cada río y el agua mejoró](https://otralectura.co/temas/jefes-de-rio-china-agua.html)
 - [Imaginemos: un responsable por cada río y plantas pagadas por agua limpia](https://otralectura.co/temas/imaginemos-rios.html)
+- [Un comal en una tumba real maya apunta a un rey forastero](https://otralectura.co/temas/tumbas-mayas-la-honradez-comal.html)
+- [Un espejo de satélite espía tomó las primeras fotos del telescopio Roman](https://otralectura.co/temas/telescopio-roman-primeras-imagenes.html)
+- [La malaria sube con el dinero de 2015, y Surinam muestra una salida](https://otralectura.co/temas/malaria-informe-mundial-estancamiento.html)
+- [Un año del veto australiano a las redes: la mayoría sigue conectada](https://otralectura.co/temas/redes-sociales-menores-australia-un-ano.html)
+- [El velocirraptor era cuatro dinosaurios, y el de las plumas era otro](https://otralectura.co/temas/velociraptor-cuatro-especies.html)
