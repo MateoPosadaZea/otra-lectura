@@ -13,6 +13,7 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 
 ## Ediciones
 
+- [El pronóstico de huracanes mejora: en 2026 se apoyó en una IA](https://otralectura.co/ediciones/2026-12-12-radar.html): 12 de diciembre de 2026.
 - [La semana: de un comal maya a los cuatro velocirraptores](https://otralectura.co/ediciones/2026-12-11-semana.html): 11 de diciembre de 2026.
 - [El velocirraptor era cuatro dinosaurios, y el de las plumas era otro](https://otralectura.co/ediciones/2026-12-11-radar.html): 11 de diciembre de 2026.
 - [Un año del veto australiano a las redes: la mayoría sigue conectada](https://otralectura.co/ediciones/2026-12-10-radar.html): 10 de diciembre de 2026.

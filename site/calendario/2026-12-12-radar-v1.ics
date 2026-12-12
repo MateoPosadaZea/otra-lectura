@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Otra lectura//Lo que viene//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-12-radar-v1@otralectura.co
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Empieza la temporada de huracanes del Atlántico\, que va hasta el 
+ 30 de noviembre.
+DESCRIPTION:NOAA\, la agencia del clima y los océanos de Estados Unidos: E
+ mpieza la temporada de huracanes del Atlántico\, que va hasta el 30 de no
+ viembre.\n\nLo contamos en Otra lectura\, «El pronóstico de huracanes me
+ jora: en 2026 se apoyó en una IA»: https://otralectura.co/ediciones/2026
+ -12-12-radar.html
+URL:https://otralectura.co/ediciones/2026-12-12-radar.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Empieza la temporada de huracanes del Atlántico\, que va hasta
+  el 30 de noviembre.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
