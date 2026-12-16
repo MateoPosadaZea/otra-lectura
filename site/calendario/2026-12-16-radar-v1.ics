@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Otra lectura//Lo que viene//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-16-radar-v1@otralectura.co
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Empiezan a regir el salario mínimo de 2027\, de 1.927.746 pesos\, 
+ y el nuevo auxilio de…
+DESCRIPTION:Gobierno nacional\, por decreto: Empiezan a regir el salario m
+ ínimo de 2027\, de 1.927.746 pesos\, y el nuevo auxilio de transporte\, d
+ e 294.254 pesos\, si el decreto confirma lo acordado.\n\nLo contamos en Ot
+ ra lectura\, «Desde enero\, el sueldo mínimo con auxilio sube 222.000 pe
+ sos al mes»: https://otralectura.co/ediciones/2026-12-16-radar.html
+URL:https://otralectura.co/ediciones/2026-12-16-radar.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Empiezan a regir el salario mínimo de 2027\, de 1.927.746 peso
+ s\, y el nuevo auxilio de…
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
