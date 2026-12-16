@@ -592,3 +592,29 @@ Formato: una regla por viñeta, con la fecha y el ajuste que la originó.
     siguen con el horizonte, y además deben dar ganas de leer. Las tres
     historias de la semana son obligatorias, no un desempate: si falta,
     tienen prioridad sobre el puntaje.
+
+- 2026-12-16 · Mateo: «Las noticias están muy ridículas… ya nadie lee, ya
+  nadie quiere leer nada, ¿qué lee la gente?». Aceptó probar ediciones más
+  cortas y más cercanas a la vida diaria. Rige desde la edición del
+  2026-12-16 y manda sobre la regla del 2026-11-26 donde choquen:
+  - **Más corto.** Unas **350 palabras** visibles en el texto principal
+    (techo: 450). Lo que no quepa, fuera: menos secciones, menos
+    contexto, una sola idea por edición. «En pocas palabras.» en dos
+    frases. Glosario, cronología y nota metodológica solo si de verdad
+    hacen falta y cortos; las fuentes y las marcas de no verificado se
+    mantienen.
+  - **Primero el «¿y a mí qué?».** El primer párrafo dice qué cambia para
+    quien lee: el bolsillo, la salud, la casa, los hijos, el trabajo, el
+    barrio, o qué puede aprender o hacer con esto. El dato curioso, si va,
+    va después.
+  - **Más cerca.** De lunes a sábado, **dos o tres** ediciones sobre algo
+    que toque la vida diaria en Colombia (precios, salario, servicios,
+    salud, transporte, educación, seguridad, clima). Las del mundo siguen,
+    pero solo si se puede decir en una frase por qué le importan a alguien
+    aquí.
+  - **Una persona y un final.** Cada edición tiene a alguien con nombre (o
+    un caso concreto) y cierra con una respuesta clara o con lo que la
+    persona puede hacer.
+  - **Se mantiene:** el rigor (nada inventado), la regla del nudo, como
+    mucho un nudo por semana y la prohibición de «plata» y del dólar
+    literal. Las tres historias por semana bajan a **al menos dos**.
