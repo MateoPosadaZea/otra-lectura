@@ -13,6 +13,8 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 
 ## Ediciones
 
+- [La semana: de Mercurio a las flores de la Sabana](https://otralectura.co/ediciones/2026-12-18-semana.html): 18 de diciembre de 2026.
+- [Una tesis de 1967 sembró las flores; ahora podrían quedar sin arancel](https://otralectura.co/ediciones/2026-12-18-radar.html): 18 de diciembre de 2026.
 - [Bajan el voltaje: qué puede notar en su casa y en el recibo](https://otralectura.co/ediciones/2026-12-17-radar.html): 17 de diciembre de 2026.
 - [Desde enero, el sueldo mínimo con auxilio sube 222.000 pesos al mes](https://otralectura.co/ediciones/2026-12-16-radar.html): 16 de diciembre de 2026.
 - [Lo llamaron hongo durante casi medio siglo: era pan amazónico enterrado](https://otralectura.co/ediciones/2026-12-15-radar.html): 15 de diciembre de 2026.
@@ -199,3 +201,8 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 - [Un año del veto australiano a las redes: la mayoría sigue conectada](https://otralectura.co/temas/redes-sociales-menores-australia-un-ano.html)
 - [El velocirraptor era cuatro dinosaurios, y el de las plumas era otro](https://otralectura.co/temas/velociraptor-cuatro-especies.html)
 - [El pronóstico de huracanes mejora: en 2026 se apoyó en una IA](https://otralectura.co/temas/pronostico-huracanes-ia.html)
+- [Ocho años y nueve rodeos: así se llega a Mercurio](https://otralectura.co/temas/bepicolombo-mercurio-separacion.html)
+- [Lo llamaron hongo durante casi medio siglo: era pan amazónico enterrado](https://otralectura.co/temas/panes-indigenas-amazonia-enterrados.html)
+- [Desde enero, el sueldo mínimo con auxilio sube 222.000 pesos al mes](https://otralectura.co/temas/salario-minimo-2027-acuerdo.html)
+- [Bajan el voltaje: qué puede notar en su casa y en el recibo](https://otralectura.co/temas/voltaje-reduccion-hogares.html)
+- [Una tesis de 1967 sembró las flores; ahora podrían quedar sin arancel](https://otralectura.co/temas/flores-arancel-estados-unidos.html)

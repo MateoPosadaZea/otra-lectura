@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Otra lectura//Lo que viene//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-18-radar-v1@otralectura.co
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:San Valentín: la temporada más grande de ventas de flores colombi
+ anas en Estados Unidos…
+DESCRIPTION:Floricultores\, con Asocolflores: San Valentín: la temporada m
+ ás grande de ventas de flores colombianas en Estados Unidos\, todavía co
+ n el arancel si el acuerdo no se ha firmado.\n\nLo contamos en Otra lectur
+ a\, «Una tesis de 1967 sembró las flores\; ahora podrían quedar sin ara
+ ncel»: https://otralectura.co/ediciones/2026-12-18-radar.html
+URL:https://otralectura.co/ediciones/2026-12-18-radar.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:San Valentín: la temporada más grande de ventas de flores col
+ ombianas en Estados Unidos…
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
