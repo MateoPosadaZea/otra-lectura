@@ -618,3 +618,54 @@ Formato: una regla por viñeta, con la fecha y el ajuste que la originó.
   - **Se mantiene:** el rigor (nada inventado), la regla del nudo, como
     mucho un nudo por semana y la prohibición de «plata» y del dólar
     literal. Las tres historias por semana bajan a **al menos dos**.
+
+- 2026-12-19 · Mateo: «¿Qué nos debería preocupar hoy como seres humanos?…
+  no solo preocupar o alertarnos: qué nos debería interesar, cuál debería
+  ser la conversación… ¿salvar el mundo? No, no lo es». Y luego: «una
+  mejor selección y curaduría de los temas. Historias que valga la pena
+  contar… que pasaron hace un tiempo atrás, que se han perdido entre tanta
+  información… transformadoras… que te dan esa otra mirada, que hacen
+  click con algo y se quedan contigo… sin importar de qué momento de
+  nuestra historia sean… que yo entre y me emocione lo que hay para
+  leer». Rige desde la edición del 2026-12-21 (el domingo 20 conserva su
+  formato) y se suma a la regla del 2026-12-16, que sigue mandando en
+  largo y forma:
+  - **La pregunta de cada día.** Antes de puntuar: *¿qué nos debería
+    importar hoy como seres humanos?* No para salvar el mundo, sino para
+    que quien lea entienda algo que antes no entendía y sepa qué hacer o
+    de qué hablar con eso. Cada candidato pasa tres preguntas; si falla
+    una, no entra:
+    1. **¿Le toca a alguien de carne y hueso?** A quien lee, a su
+       familia, a su barrio, en estos meses o en estos años; o a la gente
+       de una historia que nos dice algo de nosotros.
+    2. **¿Deja algo para entender o decidir?** Si solo produce angustia,
+       no entra. Si deja una herramienta, una pregunta mejor o un «ah, por
+       eso pasa», sí.
+    3. **¿Vale la pena hablarlo en la mesa?** Si nadie lo comentaría en la
+       comida, no es nuestro tema.
+    El asombro (un descubrimiento curioso) también cuenta, pero como
+    elección consciente y dentro de una historia, no como relleno.
+  - **Las grandes conversaciones.** Casi todo lo que importa cae en pocas:
+    el agua, el clima y la energía; la salud y el cuidado (envejecer,
+    quién cuida a quién); el trabajo y lo que le hace la tecnología; en
+    qué creer (la confianza en la información); cómo convivimos. No hay
+    que cubrirlas todas: cada edición es un hilo de alguna, y la nota
+    metodológica dice de cuál.
+  - **Historias perdidas.** De las historias de la semana (al menos dos),
+    **al menos una** es una historia del pasado, de cualquier época, que
+    se perdió entre tanta información y que cambia la manera de ver algo
+    de hoy. **No necesita gancho noticioso**: basta con que pase las tres
+    preguntas. La prueba es doble: ¿hace click con algo que quien lee ya
+    vive o sabe?, y ¿se le va a quedar una semana después? Si la respuesta
+    honesta a cualquiera es no, se cambia.
+  - **Curaduría, no prisa.** Las historias salen de un banco que se
+    prepara con tiempo, `HISTORIAS.md`: candidatas ya investigadas, con
+    sus fuentes, la otra mirada que dan y por qué se quedan. Cada mañana
+    se elige del banco o se trae una mejor; la que se usa se marca como
+    publicada y la que no pasa la verificación se marca como descartada,
+    con el motivo. Cada día se comparan al menos cinco candidatos antes de
+    elegir, y los «Descartes» dicen por qué perdieron.
+  - **Se mantiene:** el formato corto (unas 350 palabras, techo 450), el
+    «¿y a mí qué?» al principio (en una historia, la frase que dice por
+    qué importa hoy), el rigor (cada escena y detalle con fuente, nada
+    novelado), la regla del nudo y la mezcla de la semana.
