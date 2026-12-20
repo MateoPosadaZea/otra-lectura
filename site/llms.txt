@@ -13,6 +13,7 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 
 ## Ediciones
 
+- [Lo que pasó esta semana · 14 al 19 de diciembre](https://otralectura.co/ediciones/2026-12-20-radar.html): 20 de diciembre de 2026.
 - [Corriente sin pérdidas casi a cero grados, pero entre dos diamantes](https://otralectura.co/ediciones/2026-12-19-radar.html): 19 de diciembre de 2026.
 - [La semana: de Mercurio a las flores de la Sabana](https://otralectura.co/ediciones/2026-12-18-semana.html): 18 de diciembre de 2026.
 - [Una tesis de 1967 sembró las flores; ahora podrían quedar sin arancel](https://otralectura.co/ediciones/2026-12-18-radar.html): 18 de diciembre de 2026.
@@ -207,3 +208,4 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 - [Desde enero, el sueldo mínimo con auxilio sube 222.000 pesos al mes](https://otralectura.co/temas/salario-minimo-2027-acuerdo.html)
 - [Bajan el voltaje: qué puede notar en su casa y en el recibo](https://otralectura.co/temas/voltaje-reduccion-hogares.html)
 - [Una tesis de 1967 sembró las flores; ahora podrían quedar sin arancel](https://otralectura.co/temas/flores-arancel-estados-unidos.html)
+- [Corriente sin pérdidas casi a cero grados, pero entre dos diamantes](https://otralectura.co/temas/superconductor-record-temperatura-hidruros.html)
