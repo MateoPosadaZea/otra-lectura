@@ -341,7 +341,7 @@ Art Institute of Chicago).
 
 ## Los niños que cargaron la vacuna en el brazo hasta Bogotá
 
-Estado: lista
+Estado: publicada 2026-12-21
 
 **Época y lugar.** 1803-1806. Salida de A Coruña (España); paso por
 Cartagena, el río Magdalena y Santafé de Bogotá, en el Nuevo Reino de
