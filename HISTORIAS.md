@@ -617,7 +617,7 @@ crédito claro de que no son de Bello.
 
 ## Cuando las máquinas reemplazaron a las operadoras de teléfono
 
-Estado: lista
+Estado: publicada 2026-12-23
 
 **Época y lugar.** 1920-1940. Estados Unidos.
 
