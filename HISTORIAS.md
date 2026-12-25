@@ -823,7 +823,7 @@ Institute of Chicago).
 
 ## Rapa Nui no se destruyó a sí misma
 
-Estado: lista
+Estado: publicada 2026-12-25
 
 **Época y lugar.** Del siglo XIII al XVIII, con estudios publicados en
 2024. Rapa Nui (Isla de Pascua), Chile.

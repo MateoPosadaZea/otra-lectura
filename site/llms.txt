@@ -13,6 +13,8 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 
 ## Ediciones
 
+- [La semana: de una vacuna en el brazo a una isla mal contada](https://otralectura.co/ediciones/2026-12-25-semana.html): 25 de diciembre de 2026.
+- [Rapa Nui no se destruyó sola, dicen sus huertos y su ADN](https://otralectura.co/ediciones/2026-12-25-radar.html): 25 de diciembre de 2026.
 - [La papa costó el doble porque en 2025 se vendió a pérdida](https://otralectura.co/ediciones/2026-12-24-radar.html): 24 de diciembre de 2026.
 - [Cuando el teléfono se volvió automático, perdieron las operadoras que ya trabajaban](https://otralectura.co/ediciones/2026-12-23-radar.html): 23 de diciembre de 2026.
 - [El recibo de luz podría subir 25 pesos por kilovatio desde julio](https://otralectura.co/ediciones/2026-12-22-radar.html): 22 de diciembre de 2026.
@@ -213,3 +215,8 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 - [Bajan el voltaje: qué puede notar en su casa y en el recibo](https://otralectura.co/temas/voltaje-reduccion-hogares.html)
 - [Una tesis de 1967 sembró las flores; ahora podrían quedar sin arancel](https://otralectura.co/temas/flores-arancel-estados-unidos.html)
 - [Corriente sin pérdidas casi a cero grados, pero entre dos diamantes](https://otralectura.co/temas/superconductor-record-temperatura-hidruros.html)
+- [Sin neveras, la vacuna llegó a Bogotá en el brazo de niños](https://otralectura.co/temas/vacuna-viruela-ninos-santafe-1804.html)
+- [El recibo de luz podría subir 25 pesos por kilovatio desde julio](https://otralectura.co/temas/contribucion-energia-ley-rescate.html)
+- [Cuando el teléfono se volvió automático, perdieron las operadoras que ya trabajaban](https://otralectura.co/temas/operadoras-telefono-automatizacion-1920.html)
+- [La papa costó el doble porque en 2025 se vendió a pérdida](https://otralectura.co/temas/papa-precio-ciclo-2026.html)
+- [Rapa Nui no se destruyó sola, dicen sus huertos y su ADN](https://otralectura.co/temas/rapa-nui-colapso-revisado.html)
