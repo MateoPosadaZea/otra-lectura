@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITULO}}</title>
+{{META}}
+<link rel="stylesheet" href="explica.css">
+<style>
+body{background:#f79a7c}
+#esc{max-width:min(440px,50svh);margin:0 auto;overflow:visible}
+#como.sed{color:#b92f22}#como.bien{color:#1c7a52}#txt{min-height:4.6em;margin:8px 0 0;text-align:left}.bot button{flex:1 1 calc(50% - 5px);padding:0 10px}
+#sol[aria-pressed=true]{background:#ffd75e}
+#goteras{background:#0f3b4c;color:#fff}#bot{max-width:480px;margin:auto}.sale{margin:18px 0 0;padding:0;list-style:none}.sale li{display:flex;justify-content:space-between;gap:14px;border-top:1.5px solid #3d6473;padding:9px 0}.sale b{font:400 25px/1.1 var(--serif);white-space:nowrap}
+#ocho{background:#ffd75e}.papel{background:#fffaf0;border-radius:4px;padding:26px 26px 30px;transform:rotate(1deg);font:400 clamp(26px,3.6vw,33px)/1.2 var(--serif)}.papel small{display:block;font:600 15px "Inter Tight",system-ui,sans-serif;margin-bottom:12px}
+#frase{display:block;margin-top:12px;background:#1c1a17;color:#1c1a17;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}#frase.ve{background:#bfe8f3}
+#ocho .par>div:first-child p+p{margin-top:12px}#sigue2{min-height:7.6em;margin-top:14px}
+#comida{background:#a9dcf0}.vasos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,3vw,34px);margin-top:28px;text-align:center}.vasos svg{max-width:150px;margin:auto}.vasos b{display:block;font:400 28px/1 var(--serif);margin-top:10px}
+.nombres{background:#fff}
+@media(max-width:640px){.vasos{grid-template-columns:repeat(6,minmax(0,1fr))}.vasos>div{grid-column:span 2}.vasos>div:nth-child(4){grid-column:2/span 2}}
+</style></head><body>
+<section class="heroe"><div class="in">
+<a class="marca" href="index.html">Otra Lectura</a>
+<h1>¿Por qué hay que tomar agua?</h1>
+<p class="sub">Porque eres un acuario con goteras. Adentro viven peces y el agua se sale todo el día.</p>
+<svg id="esc" viewBox="0 0 420 320" role="img" aria-label="Una niña cuyo cuerpo es un acuario con peces. El agua sube y baja, y sale por la piel, la boca y una llave."></svg>
+<div class="caja">
+<div class="preg"><span class="cifra" id="hora"></span><span class="cifra" id="como"></span></div>
+<p id="txt" aria-live="polite"></p>
+<div class="bot"><button id="pasa">Pasa una hora</button><button id="vaso">Tomar un vaso</button><button id="sandia" class="b2">Comer sandía</button><button id="sol" class="b2" aria-pressed="false">Sacar el sol</button></div>
+</div></div></section>
+<section id="goteras"><div class="in par">
+<div><h2>¿Por dónde se sale?</h2>
+<p>Un adulto tranquilo pierde unos dos litros y medio al día. Casi todo se va sin que se dé cuenta.</p>
+<ul class="sale"><li>Por la orina<b>litro y medio</b></li><li>Por la piel<b>medio litro</b></li><li>Por el aire que sopla<b>menos de medio</b></li><li>Por el popó<b>un poquito</b></li><li>Por el sudor<b id="sud"></b></li></ul>
+<label for="h" style="display:block;font-weight:600;margin-top:22px" id="lh"></label>
+<div class="ctl"><input type="range" id="h" min="0" max="4" step="1" value="1"></div>
+<p class="nota">Cantidades aproximadas. Jugando al sol, un litro de sudor por hora es un ejemplo: hay quien suda la mitad y quien suda el doble.</p></div>
+<svg id="bot" viewBox="0 0 440 330" role="img" aria-label="Botellas de un litro que muestran cuánta agua se pierde en el día"></svg>
+</div></section>
+<section id="ocho"><div class="in par">
+<div><h2>¿Y los ocho vasos?</h2>
+<p>Dos litros y medio son más o menos diez vasos. De una cuenta así parece venir la idea de los ocho vasos al día. Pero al papel le falta una frase.</p>
+<p id="sigue2" aria-live="polite">En 1945, un grupo de expertos en Estados Unidos escribió cuánta agua necesita una persona.</p>
+<div class="bot"><button id="leer">Destapar la frase</button></div></div>
+<div class="papel"><small>1945, resumido</small>Un adulto necesita unos dos litros y medio de agua al día. <span id="frase" aria-hidden="true">La mayor parte ya viene en la comida.</span></div>
+</div></section>
+<section id="comida"><div class="in">
+<h2>El agua también se come</h2>
+<p>Esto es lo que quedaría en el vaso si le sacáramos el agua a la comida.</p>
+<div class="vasos" id="vasos"></div>
+<p class="nota">Hoy se calcula que la comida pone cerca de 2 de cada 10 partes del agua del día, o un poco más. El resto se toma: en agua, jugo, café, leche o sopa.</p>
+</div></section>
+<section class="nombres"><div class="in">
+<h2>Los nombres de verdad</h2>
+<dl><div><dt>Los peces son tus células</dt><dd>Son las piezas vivas de las que estás hecho. Viven en agua y también tienen agua por dentro.</dd></div>
+<div><dt>El acuario es tu cuerpo</dt><dd>Más de la mitad del peso de un adulto es agua, cerca de 60 de cada 100 partes.</dd></div>
+<div><dt>La campana es la sed</dt><dd>Un pedacito del cerebro prueba qué tan salada está la sangre. Con un cambio de 1 o 2 de cada 100, suena.</dd></div>
+<div><dt>La llave son los riñones</dt><dd>Limpian la sangre y deciden cuánta agua sale. Si falta, cierran la llave y la orina se ve más amarilla.</dd></div>
+<div><dt>La gotera del calor es el sudor</dt><dd>Sirve para algo: cuando se seca sobre la piel, se lleva el calor. Es el aire acondicionado del cuerpo.</dd></div>
+<div><dt>El agua también es el río</dt><dd>La sangre es casi toda agua. Por ella viajan la comida y el aire hasta cada pez, y por ella salen las basuras.</dd></div></dl>
+<p class="chico">Dónde se queda corto el cuento: en el dibujo el agua baja mucho para que se vea. En la vida real la sed suena muchísimo antes. En algunas personas mayores la campana suena más bajito. Y también existe el exceso: tomar muchísima agua en poco tiempo puede dejar la sangre con muy poca sal, y eso es peligroso. No hay un número igual para todos. Cambia con el calor, el movimiento, el tamaño, el embarazo y las enfermedades.</p>
+<p class="chico">Fuentes: <a href="https://geiselmed.dartmouth.edu/news/2002_h2/08aug2002_water.shtml">Heinz Valtin, Dartmouth, 2002</a>, que buscó pruebas de los ocho vasos y no las encontró. También cree posible otro origen: un libro de 1974. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7692653">Historia de las recomendaciones de agua</a>; <a href="https://psu.pb.unizin.org/nutr100/?p=1856">Penn State</a> y <a href="https://nap.edu/read/11537/chapter/15">Academias Nacionales de Estados Unidos</a>, sobre las pérdidas; <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5763530/">cuándo suena la sed</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/6472364/">sed en personas mayores</a>; <a href="https://cieah.ulpgc.es/?p=147">Universidad de Las Palmas</a> y <a href="https://www.upmc.com/healthbeat/family-health/foods-to-help-with-hydration">UPMC</a>, sobre el agua de la comida; <a href="https://research.brighton.ac.uk/en/publications/variation-in-human-water-turnover-associated-with-environmental-a/">Yamada y otros, 2022</a>, que midieron a más de 5.600 personas y encontraron de 1 a 6 litros al día.</p>
+</div></section>
+<footer><div class="in"><a class="marca" href="index.html">Otra Lectura</a><a href="como-nos-dormimos.html">Siguiente: ¿Cómo nos dormimos?</a><a href="como-funcionan-las-cosas.html">Todas las explicaciones</a></div></footer>
+<script src="explica.js"></script>
+<script>
+{
+let w=96,h=8,sol=false,msg='El acuario está lleno y los peces nadan tranquilos. Mira qué pasa con las horas.',ver=w,extra=0;
+const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const Y=w=>mix(292,136,cl((w-30)/70));
+$('esc').innerHTML=`<path d="M-600 304H1020v16H-600Z" fill="#dd7a5b"/><g id="sl"></g><path d="M176 290v18h-22M244 290v18h22" stroke="#e8483a" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<clipPath id="tq"><path d="M128 150q0-28 34-28h96q34 0 34 28v114q0 30-30 30H158q-30 0-30-30Z"/></clipPath><path d="M128 150q0-28 34-28h96q34 0 34 28v114q0 30-30 30H158q-30 0-30-30Z" fill="#fff" fill-opacity=".55"/><g clip-path="url(#tq)"><g id="ag"></g><g id="pz"></g></g><path d="M128 150q0-28 34-28h96q34 0 34 28v114q0 30-30 30H158q-30 0-30-30Z" fill="none" stroke="#fff" stroke-width="7"/><path d="M144 158v70" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+<g id="ll"></g><g id="gt"></g>${persona(130,-32,.4,'<g id="cb"></g>')}<g id="cp"></g>`;
+const pez=(x,y,c,d,e,triste)=>`<g transform="translate(${x} ${y}) scale(${d*e} ${e})"><path d="M-13 0l-13-9v18Z" fill="${c}"/><ellipse rx="16" ry="10" fill="${c}"/><circle cx="7" cy="-2" r="4" fill="#fff"/><circle cx="8" cy="-2" r="2" fill="#1c1a17"/><path d="M8 ${triste?6:4}q3 ${triste?-3:3} 6 0" stroke="#1c1a17" stroke-width="1.6" fill="none"/></g>`;
+function cuadro(t){
+ ver+=(w-ver)*(quieto?1:.09);const y=Y(ver),sed=w<82,k=t/1000;
+ $('ag').innerHTML=`<path d="M120 ${y}q22 ${4*Math.sin(k*2)} 45 0t45 0 45 0 45 0V310H120Z" fill="#2aa7cf"/><path d="M120 ${y}q22 ${4*Math.sin(k*2)} 45 0t45 0 45 0 45 0" fill="none" stroke="#bfe8f3" stroke-width="5"/>`;
+ const lim=286-y;$('pz').innerHTML=[['#ffd75e',.55,.2,1],['#e8483a',.38,.5,.9],['#fff',.47,.75,.8],['#f0a52e',.3,.93,.75]].map(([c,v,f,e],i)=>{const a=k*v+i*1.9,x=210+Math.sin(a)*56,yy=Math.min(284,Math.max(y+14,y+lim*f+Math.sin(a*2)*4));return pez(x,yy,c,Math.cos(a)>0?1:-1,e,sed)}).join('');
+ const n=sol?5:2;let g='';for(let i=0;i<n;i++)for(const L of [-1,1]){const f=(k*(sol?.7:.3)+i/n+(L>0?.13:0))%1;g+=`<path transform="translate(${210+L*(93+f*14)} ${150+i*(120/n)+f*34}) scale(${1-f*.4})" d="M0-9q8 10 0 15-8-5 0-15Z" fill="#2aa7cf" opacity="${1-f}"/>`}
+ for(let i=0;i<2;i++){const f=(k*.35+i/2)%1;g+=`<circle cx="${262+f*34}" cy="${88-f*12}" r="${4+f*7}" fill="#fff" opacity="${.7*(1-f)}"/>`}
+ const q=extra>0?6:sed?1:2,co=extra>0?'#eaf6d0':sed?'#e0a51c':'#ffe98a';for(let i=0;i<q;i++){const f=(k*(extra>0?1.2:.5)+i/q)%1;g+=`<circle cx="${334}" cy="${276+f*26}" r="${extra>0?5:4}" fill="${co}"/>`}
+ $('gt').innerHTML=g;
+ if(!quieto)requestAnimationFrame(cuadro);
+}
+function pinta(){
+ const sed=w<82,muy=w<58;$('hora').textContent=(h%12||12)+(h%24<12?' a. m.':' p. m.');$('como').textContent=extra>0?'Le sobra':muy?'Le falta mucha':sed?'¡Sed!':'Está bien';$('como').className='cifra '+(sed?'sed':'bien');$('txt').textContent=msg;
+ $('cb').innerHTML=nina('w',{pelo:1,d:muy?.55:sed?.2:0,lvl:0});
+ $('sl').innerHTML=sol?`<circle cx="66" cy="62" r="34" fill="#ffd75e"/><g stroke="#ffd75e" stroke-width="7" stroke-linecap="round">${[0,45,90,135,180,225,270,315].map(a=>`<path d="M66 14V4" transform="rotate(${a} 66 62)"/>`).join('')}</g>`:'';
+ $('cp').innerHTML=sed?`<g transform="translate(330 58) rotate(12)"><path d="M-30 22q8-8 8-26a22 22 0 0 1 44 0q0 18 8 26Z" fill="#ffd75e" stroke="#1c1a17" stroke-width="4" stroke-linejoin="round"/><circle cy="27" r="7" fill="#1c1a17"/><path d="M-44-18q-8 14 0 28M44-18q8 14 0 28" fill="none" stroke="#1c1a17" stroke-width="4" stroke-linecap="round"/></g>`:'';
+ $('ll').innerHTML=`<path d="M288 246h36q14 0 14 14v8h-12v-6h-38Z" fill="#8b8680"/><path d="M${extra>0?'304 226h24M316 226v20':sed?'316 222v24M304 234h24':'306 230l20 0M316 230v16'}" stroke="#e8483a" stroke-width="7" stroke-linecap="round"/>`;
+ $('sol').setAttribute('aria-pressed',sol);$('sol').textContent=sol?'Quitar el sol':'Sacar el sol';if(quieto)cuadro(0);
+}
+const llena=(n,que)=>{const antes=w;w+=n;extra=Math.max(0,w-100);msg=extra>0?'Ya no cabe más. Los riñones abren la llave y el agua que sobra sale como orina casi transparente.':antes<82&&w>=82?`${que} y la campana se calla. El agua vuelve a su sitio y los peces, a lo suyo.`:w<82?`${que}. Ayuda, pero la campana sigue sonando.`:`${que}. El nivel sube un poco y no pasa nada raro.`;pinta();if(extra>0){w=100;setTimeout(()=>{extra=0;pinta()},2600)}};
+$('pasa').onclick=()=>{h=(h+1)%24;extra=0;w=Math.max(44,w-(sol?11:5));msg=w<58?'Queda muy poca. Los peces trabajan apretados: llegan el cansancio, el dolor de cabeza y la boca seca.':w<82?'¡Suena la campana! Es la sed. Los riñones también ayudan: cierran la llave para no botar tanta.':sol?'Con el sol, la gotera grande es la piel. Sudas para no recalentarte y el agua baja más rápido.':'Se fue un poco al soplar, un poco por la piel y otro poco por la orina. Ni lo notaste.';pinta()};
+$('vaso').onclick=()=>llena(13,'Tomaste un vaso');$('sandia').onclick=()=>llena(9,'La sandía es casi toda agua');
+$('sol').onclick=()=>{sol=!sol;msg=sol?'Salió el sol. El cuerpo abre la gotera del sudor para refrescarse. Pasa unas horas y mira.':'Volvió la sombra. La piel gotea menos.';pinta()};
+pinta();if(quieto)cuadro(0);else requestAnimationFrame(cuadro);
+function bot(){const n=+$('h').value,t=2.5+n;$('sud').textContent=n?(n==1?'un litro':n+' litros'):'casi nada';$('lh').textContent=n?`${n==1?'Una hora':n+' horas'} jugando al sol`:'Todo el día a la sombra';$('h').setAttribute('aria-valuetext',$('lh').textContent);
+ let s='';for(let i=0;i<7;i++){const f=cl(t-i),x=26+(i%4)*102+(i>3?51:0),y=i>3?170:8,c=i>=2.5?'#f79a7c':'#2aa7cf';s+=`<g transform="translate(${x} ${y})"><clipPath id="b${i}"><path d="M28 14v16q-22 10-22 32v68q0 14 14 14h42q14 0 14-14V62q0-22-22-32V14Z"/></clipPath><path d="M28 14v16q-22 10-22 32v68q0 14 14 14h42q14 0 14-14V62q0-22-22-32V14Z" fill="#fff" fill-opacity=".12"/><g clip-path="url(#b${i})">${i==2&&f>.5?`<rect y="${144-114*f}" width="84" height="130" fill="#f79a7c"/><rect y="${144-57}" width="84" height="60" fill="#2aa7cf"/>`:`<rect y="${144-114*f}" width="84" height="130" fill="${i>2?'#f79a7c':'#2aa7cf'}"/>`}</g><path d="M28 14v16q-22 10-22 32v68q0 14 14 14h42q14 0 14-14V62q0-22-22-32V14Z" fill="none" stroke="#fff" stroke-width="4.5" stroke-linejoin="round" opacity="${f?1:.35}"/><path d="M24 8h34" stroke="${f?'#e8483a':'#3d6473'}" stroke-width="12" stroke-linecap="round"/></g>`}
+ $('bot').innerHTML=s}
+$('h').oninput=bot;bot();
+$('leer').onclick=()=>{$('frase').className='ve';$('frase').removeAttribute('aria-hidden');$('leer').hidden=true;$('sigue2').textContent='Esa segunda frase se fue perdiendo y el cuento quedó por la mitad. En 2002, un médico experto en riñones buscó las pruebas de que todos necesitamos ocho vasos. No las encontró. Para casi todos, la campana de la sed hace bien la cuenta.'};
+$('vasos').innerHTML=[['Pepino',95,'#7cc297'],['Sandía',91,'#e8483a'],['Huevo cocido',70,'#ffd75e'],['Arroz cocido',68,'#fff'],['Pan',35,'#d99a4e']].map(([n,p,c],i)=>`<div><svg viewBox="0 0 120 150" role="img" aria-label="${n}: ${p} de cada 100 partes son agua"><clipPath id="k${i}"><path d="M14 8h92l-10 134H24Z"/></clipPath><g clip-path="url(#k${i})"><rect width="120" height="150" fill="#fff" opacity=".6"/><rect y="${142-134*p/100}" width="120" height="150" fill="#2aa7cf"/><rect y="${142-134*p/100}" width="120" height="6" fill="#bfe8f3"/></g>${[
+ '<g transform="translate(60 92) rotate(-24)"><rect x="-34" y="-13" width="68" height="26" rx="13" fill="#2f8f4e"/><path d="M-22-4h44M-18 5h38" stroke="#8fd19e" stroke-width="3" stroke-linecap="round"/></g>',
+ '<path d="M24 76h72a36 36 0 0 1-72 0Z" fill="#2f8f4e"/><path d="M31 76h58a29 29 0 0 1-58 0Z" fill="#e8483a"/><path d="M48 84v5M60 88v5M72 84v5" stroke="#1c1a17" stroke-width="4" stroke-linecap="round"/>',
+ '<ellipse cx="60" cy="94" rx="25" ry="31" fill="#fff"/><circle cx="60" cy="100" r="13" fill="#f0a52e"/>',
+ '<path d="M30 92q30-44 60 0Z" fill="#fff"/><path d="M26 92h68q-4 30-34 30t-34-30Z" fill="#e8483a"/>',
+ '<path d="M32 118V84q-10-22 28-22t28 22v34Z" fill="#d99a4e"/><path d="M40 112V86q-6-16 20-16t20 16v26Z" fill="#f6d9a8"/>'][i]}<path d="M14 8h92l-10 134H24Z" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/></svg><b>${n}</b>${p} de 100</div>`).join('');
+}
+</script></body></html>

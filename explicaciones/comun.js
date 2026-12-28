@@ -56,3 +56,15 @@ const JULIO={piel:'#e3a981',sombra:'#c98a62',pelo:'#8b8680',camisa:'#f0a52e',tip
 // Edificio de w por h apoyado en y=0; ventana(i) devuelve el dibujo de cada ventana de 40x40
 const edificio=(w,pisos,col,ventana)=>{let s=`<path d="M${-w/2} 0V${-pisos*52-16}H${w/2}V0Z" fill="#e8483a"/><path d="M${w/2-14} 0V${-pisos*52-16}H${w/2}V0Z" fill="#c73a2d"/><path d="M${-w/2-8} ${-pisos*52-26}h${w+16}v14h${-w-16}Z" fill="#fff"/>`;
  for(let p=0;p<pisos;p++)for(let c=0;c<col;c++)s+=`<g transform="translate(${-w/2+(w-14)*(c+.5)/col-20} ${-p*52-50})">${ventana(p*col+c)}</g>`;return s};
+const letra=(x,y,t,s,a='middle',f='#1c1a17')=>`<text x="${x}" y="${y}" text-anchor="${a}" font-family="Instrument Serif,serif" font-size="${s}" fill="${f}">${t}</text>`;
+const persona=(x,y,e,c)=>`<g transform="translate(${x} ${y}) scale(${e})">${c}</g>`;
+const casco='<path d="M92 190q0-96 108-96t108 96Z" fill="#ffd75e"/><path d="M200 94q108 0 108 96h-48q0-70-60-96Z" fill="#e6b62f"/><path d="M78 184h244v18H78Z" fill="#ffd75e"/><path d="M186 88h28v96h-28Z" fill="#fff" opacity=".7"/>';
+// Alcancía con candado (viewBox 0 0 440 360): v vendidos de 20, meta para abrirla.
+function alcancia(v,META){
+ const ok=v>=META,X=226,W=192,h=cl(v/20)*118,m=(x,y)=>`<circle cx="${x}" cy="${y}" r="10" fill="#ffd75e" stroke="#d99a1f" stroke-width="3"/>`;
+ let s=`<path d="M0 340h440v20H0Z" fill="#e3b52f"/>`+(ok?`<path d="M${X} 340V56h${W}v284Z" fill="#e8483a"/><path d="M${X+W-12} 56h12v284h-12Z" fill="#c73a2d"/>`:`<path d="M${X} 340V56h${W}v284" fill="#fff" fill-opacity=".45" stroke="#1c1a17" stroke-width="3.5" stroke-dasharray="9 8"/>`);
+ for(let i=0;i<20;i++){const x=X+16+(i%4)*42,y=286-Math.floor(i/4)*54,on=i<v;s+=`<rect x="${x}" y="${y}" width="32" height="36" rx="3" fill="${on?'#fff':ok?'#8b2a20':'none'}" ${on?'stroke="#1c1a17" stroke-width="3"':ok?'':'stroke="#1c1a17" stroke-width="2.5" stroke-dasharray="6 6"'}/>${on?`<path d="M${x+8} ${y+19}l6 7 11-14" fill="none" stroke="#1c7a52" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`:''}`}
+ return s+`<clipPath id="al"><rect x="40" y="188" width="126" height="146" rx="26"/></clipPath><rect x="40" y="188" width="126" height="152" rx="26" fill="#fff" fill-opacity=".7"/><g clip-path="url(#al)"><rect x="40" y="${334-h}" width="126" height="${h+6}" fill="#f0a52e"/>${[...Array(v)].map((_,i)=>m(58+(i%5)*23,328-Math.floor(i/5)*28)).join('')}</g><rect x="40" y="188" width="126" height="152" rx="26" fill="none" stroke="#1c1a17" stroke-width="5"/><path d="M82 188h42" stroke="#1c1a17" stroke-width="11" stroke-linecap="round"/>
+ <path d="M34 ${334-META/20*118}h138" stroke="#e8483a" stroke-width="4" stroke-dasharray="8 6"/>${letra(177,340-META/20*118,'meta',23,'start','#b92f22')}
+ <path d="M${ok?'86 142V124a17 17 0 0 1 34 0v4':'86 152V134a17 17 0 0 1 34 0v18'}" fill="none" stroke="#1c1a17" stroke-width="8" stroke-linecap="round"/><rect x="74" y="146" width="58" height="40" rx="8" fill="${ok?'#1c7a52':'#e8483a'}"/><circle cx="103" cy="163" r="5" fill="#fff"/><path d="M103 164v10" stroke="#fff" stroke-width="4"/>`;
+}

@@ -31,3 +31,8 @@ dt{font:400 27px/1.1 var(--serif)}dt{text-wrap:balance}dd{margin:4px 0 0;text-wr
 footer{background:var(--ink);color:#fff;padding-block:34px 44px}footer .in{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center}
 footer .marca{margin:0 auto 0 0}footer a:not(.marca){display:inline-block;padding:10px 0}
 @media(max-width:560px){dl{grid-template-columns:minmax(0,1fr)}.dos{gap:16px}.dos p{font-size:16px}.dos h3{font-size:24px}footer .marca{width:100%}}
+.par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,5vw,64px);align-items:center}
+.nota{font-size:15px;margin-top:20px}.bot{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.bot button{flex:1 1 130px}.b2{background:#e9e4d9;color:var(--ink)}
+.preg{display:flex;justify-content:space-between;align-items:baseline;gap:12px;text-align:left}
+@media(max-width:700px){.par{grid-template-columns:minmax(0,1fr)}}
+.heroe .sub{text-wrap:balance}

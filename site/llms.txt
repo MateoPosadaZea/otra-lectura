@@ -13,7 +13,9 @@ Sitio colombiano en español. Cada día explica un problema que se repite (un «
 
 ## Cómo funcionan las cosas (explicaciones con dibujos)
 
-- [¿Cómo se compra un apartamento?](https://otralectura.co/como-se-compra-un-apartamento.html): Un apartamento no se puede pasar de mano en mano. Lo que cambia es un nombre en un libro. Mira en qué momento pasa a ser tuyo.
+- [¿Por qué hay que tomar agua?](https://otralectura.co/por-que-hay-que-tomar-agua.html): Porque eres un acuario con goteras. Mira por dónde se sale el agua, cómo suena la sed y de dónde salió la idea de los ocho vasos.
+- [¿Cómo se compra un apartamento que no existe?](https://otralectura.co/como-se-compra-un-apartamento-sobre-planos.html): Comprar sobre planos es comprar un dibujo. Mueve los meses y mira dónde está el dinero, qué has firmado y cuándo pasa a ser tuyo.
+- [¿Cómo se compra un apartamento usado?](https://otralectura.co/como-se-compra-un-apartamento.html): Un apartamento no se puede pasar de mano en mano. Lo que cambia es un nombre en un libro. Mira en qué momento pasa a ser tuyo.
 - [¿Cómo funciona una deuda?](https://otralectura.co/como-funciona-una-deuda.html): Una deuda es un bicho peludo que vive en tu casa. Mira cómo le crece el pelo cada mes y por qué al comienzo casi toda la cuota se va en intereses.
 - [¿Cómo nos dormimos?](https://otralectura.co/como-nos-dormimos.html): Imagina que tu cabeza es un frasco que se llena de arena. Mueve la hora del día y mira qué pasa adentro cuando nos da sueño.
 

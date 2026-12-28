@@ -66,7 +66,7 @@ historia sigue este orden:
 ## Cómo funcionan las cosas
 
 Es una sección aparte del periódico. Explica con dibujos cosas que damos
-por sentadas, como [el sueño, una deuda o la compra de un apartamento](como-funcionan-las-cosas.html),
+por sentadas, como [el sueño, una deuda o el agua](como-funcionan-las-cosas.html),
 para que las entienda un niño. No da consejos: cuenta cómo funcionan, y al
 final trae los nombres de verdad, las fuentes y lo que la comparación no
 alcanza a explicar.
