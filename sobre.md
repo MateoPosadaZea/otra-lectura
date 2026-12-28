@@ -73,8 +73,6 @@ alcanza a explicar.
 
 ## El calendario
 
-El periódico está en pausa desde el 28 de diciembre de 2026. Este es el
-ritmo con el que salía:
 
 - **Todos los días**, antes de las 6 de la mañana (hora de Colombia).
 - **Viernes**: además, **La semana**, un repaso corto de lo contado y de

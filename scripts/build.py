@@ -1460,7 +1460,7 @@ def html_primera_plana(dias, raiz="", cuantas=12):
     hoy = sorted(del_dia, key=lambda o: (o["orden"], o["slug"]))
     abre = hoy[0]
     href = f"{raiz}ediciones/{abre['slug']}.html"
-    edicion = " · ".join((["Última edición"] + ([f"Edición {html.escape(abre['edicion'])}"] if abre["edicion"] else [])
+    edicion = " · ".join((["Hoy"] + ([f"Edición {html.escape(abre['edicion'])}"] if abre["edicion"] else [])
                           + [minutos_lectura(abre)]))
     bajada = entradilla(abre)
     temas = ""
@@ -1500,7 +1500,7 @@ def html_primera_plana(dias, raiz="", cuantas=12):
         b = entradilla(e)
         b = recortar(b, 220) if b else ""
         imagen = miniatura_grabado(e, raiz, False) if con_imagen else ""
-        ante = ("Última · " if e["fecha"] == fecha else "") + _ante_nota(e)
+        ante = ("Hoy · " if e["fecha"] == fecha else "") + _ante_nota(e)
         return f"""<li class="pp-nota{' pp-con-grabado' if imagen else ''}">
 {imagen}<p class="plana-ante">{ante}</p>
 <h3 class="plana-titulo"><a href="{h}">{html.escape(e['titulo'])}</a></h3>
