@@ -1,0 +1,33 @@
+/* Explicaciones: carteles de color plano, dibujo grande y poco texto. */
+@font-face{font-family:"Instrument Serif";src:url("fuentes/instrument-serif.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"UnifrakturMaguntia";src:url("fuentes/unifraktur.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Inter Tight";src:url("fuentes/inter-tight.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:only light;--ink:#1c1a17;--rojo:#e8483a;--serif:"Instrument Serif","Times New Roman",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:17px/1.5 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,8vw,64px)}h2{font-size:clamp(36px,6vw,52px)}h3{font-size:28px}
+p{margin:0;max-width:36em;text-wrap:pretty}svg{display:block;width:100%}a{color:inherit;text-underline-offset:.18em}
+section,footer{padding:clamp(36px,6vw,76px) max(5vw,18px)}
+.in{max-width:1000px;margin:auto}h2+p{margin-top:12px}
+.marca{display:inline-block;font:400 27px/1 "UnifrakturMaguntia",serif;text-decoration:none;padding:8px 0;margin-bottom:12px}
+.heroe{padding-top:14px;padding-bottom:28px;text-align:center}.heroe>.in{max-width:620px}.heroe p{margin-inline:auto}.heroe .sub{margin-top:8px}
+.caja{background:#fff;color:var(--ink);border-radius:22px;padding:16px 20px 18px;position:relative}
+.cifra{font:400 32px/1 var(--serif)}
+.ctl{display:flex;gap:14px;align-items:center;margin-top:8px}
+button{font:600 16px "Inter Tight",system-ui,sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--ink);color:#fff;cursor:pointer;flex:none}
+input[type=range]{appearance:none;-webkit-appearance:none;flex:1;height:44px;background:none;margin:0;width:100%;cursor:pointer}
+input::-webkit-slider-runnable-track{height:10px;border-radius:5px;background:#d8d2c6}
+input::-moz-range-track{height:10px;border-radius:5px;background:#d8d2c6}
+input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-12px;border-radius:50%;background:var(--rojo);border:4px solid #fff;box-shadow:0 1px 5px #0005}
+input::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--rojo);border:4px solid #fff}
+:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,5vw,64px);margin-top:28px}
+.dos svg{max-width:330px;margin:auto}.dos h3{margin:14px 0 6px}
+.nombres{background:#fff}dl{margin:24px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px clamp(18px,5vw,64px)}
+dt{font:400 27px/1.1 var(--serif)}dt{text-wrap:balance}dd{margin:4px 0 0;text-wrap:pretty}
+.chico{font-size:15px;margin-top:30px}.chico+.chico{margin-top:12px}
+footer{background:var(--ink);color:#fff;padding-block:34px 44px}footer .in{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center}
+footer .marca{margin:0 auto 0 0}footer a:not(.marca){display:inline-block;padding:10px 0}
+@media(max-width:560px){dl{grid-template-columns:minmax(0,1fr)}.dos{gap:16px}.dos p{font-size:16px}.dos h3{font-size:24px}footer .marca{width:100%}}

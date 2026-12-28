@@ -43,6 +43,20 @@ IMAGENES = RAIZ / "imagenes"
 CANDIDATAS = RAIZ / "candidatas.md"
 AYUDA = RAIZ / "ayuda.md"
 SOBRE = RAIZ / "sobre.md"
+SOBRE_DIARIO = RAIZ / "sobre-diario.md"
+
+# Desde el 28 de diciembre de 2026, Otra lectura explica cómo funcionan las
+# cosas. Cada explicación es una página propia en explicaciones/<slug>.html;
+# la portada es explicaciones/portada.html y el diario queda en diario.html.
+EXPLICACIONES_DIR = RAIZ / "explicaciones"
+EXPLICACIONES = [  # (slug, título, descripción, fecha), la más nueva primero
+    ("como-funciona-una-deuda", "¿Cómo funciona una deuda?",
+     "Una deuda es un bicho peludo que vive en tu casa. Mira cómo le crece el pelo cada mes "
+     "y por qué al comienzo casi toda la cuota se va en intereses.", "2026-12-28"),
+    ("como-nos-dormimos", "¿Cómo nos dormimos?",
+     "Imagina que tu cabeza es un frasco que se llena de arena. Mueve la hora del día y mira "
+     "qué pasa adentro cuando nos da sueño.", "2026-12-28"),
+]
 
 # Dirección pública del sitio, sin barra final (p. ej. "https://otra-lectura.xxx.workers.dev").
 # Hace falta para las vistas previas al compartir (og:image y og:url deben ser
@@ -67,10 +81,8 @@ def editor_ld():
 
 
 DESCRIPCION_SITIO = (
-    "Otra manera de leer noticias, con contexto, soluciones y contrapeso. Cada "
-    "día, los problemas que se repiten en Colombia, América Latina "
-    "y el mundo, con su contexto histórico, las soluciones que ya funcionan en "
-    "otros lugares y sus críticas.")
+    "Cómo funcionan las cosas que damos por sentadas, explicadas con dibujos "
+    "para que las entienda un niño.")
 
 # Mientras el proyecto está en calibración, el sitio pide no ser indexado
 # (robots.txt con Disallow total y meta noindex). Para abrirlo a buscadores,
@@ -924,7 +936,7 @@ def html_menu(raiz, seccion=None):
     def item(clave, href, nombre):
         marca = ' aria-current="page"' if clave == seccion else ""
         return f'<li><a href="{href}"{marca}>{html.escape(nombre)}</a></li>'
-    items = [item("inicio", f"{raiz}index.html", "Inicio")]
+    items = [item("inicio", f"{raiz}index.html", "Inicio"), item("diario", f"{raiz}diario.html", "El diario")]
     items += [item(c, f"{raiz}categorias/{c}.html", CATEGORIAS[c]) for c in CATEGORIAS_ACTIVAS]
     items.append(item("buscar", f"{raiz}buscar.html", "Buscar"))
     items.append(item("sobre", f"{raiz}sobre.html", "¿Qué es esto?"))
@@ -945,6 +957,11 @@ def rss(ediciones):
     def fecha_rss(f):
         return format_datetime(datetime.fromisoformat(f).replace(hour=5, tzinfo=bogota))
     items = []
+    for slug, titulo, descripcion, fecha in EXPLICACIONES:
+        url = f"{SITIO_URL}/{slug}.html"
+        items.append(f"<item><title>{html.escape(titulo)}</title><link>{url}</link>"
+                     f"<guid isPermaLink=\"true\">{url}</guid><pubDate>{fecha_rss(fecha)}</pubDate>"
+                     f"<description>{html.escape(descripcion)}</description></item>")
     for e in ediciones[:20]:
         url = f"{SITIO_URL}/ediciones/{e['slug']}.html"
         items.append(f"<item><title>{html.escape(e['titulo'])}</title><link>{url}</link>"
@@ -962,15 +979,17 @@ def rss(ediciones):
 def llms_txt(ediciones, hilos):
     """Guía para asistentes de IA (formato llms.txt): qué es el sitio y dónde está cada cosa."""
     lineas = [f"# {NOMBRE_SITIO}", "", f"> {DESCRIPCION_SITIO}", "",
-              "Sitio colombiano en español. Cada día explica un problema que se repite (un «nudo»): "
-              "qué pasó, por qué se repite, quién lo está resolviendo, el contrapeso y la historia. "
+              "Sitio colombiano en español. Explica con dibujos cómo funcionan cosas de la vida diaria, sin dar "
+              "consejos. Entre septiembre y diciembre de 2026 fue un diario; sus ediciones siguen en línea. "
               "Toda cifra tiene su fuente al final de cada edición; lo no verificado se marca así; "
               "los errores se corrigen con una nota visible y fechada. Al citar, enlace la edición.", "",
               "## Sobre el sitio", "",
               f"- [¿Qué es esto?]({SITIO_URL}/sobre.html): propósito, método y en qué se puede confiar",
               f"- [Días anteriores]({SITIO_URL}/archivo.html): todas las ediciones por fecha",
               f"- [Decisiones]({SITIO_URL}/decisiones.html): decisiones públicas pendientes que seguimos",
-              f"- [RSS]({SITIO_URL}/feed.xml)", "", "## Ediciones", ""]
+              f"- [RSS]({SITIO_URL}/feed.xml)", "", "## Explicaciones", "",
+              *[f"- [{t}]({SITIO_URL}/{s}.html): {d}" for s, t, d, _ in EXPLICACIONES],
+              "", "## Ediciones del diario", ""]
     for e in ediciones:
         nudos = [t for t in e["titulos_nudos"] if t.lower() not in e["titulo"].lower()]
         lineas.append(f"- [{e['titulo']}]({SITIO_URL}/ediciones/{e['slug']}.html): "
@@ -1433,7 +1452,7 @@ def html_primera_plana(dias, raiz="", cuantas=12):
     hoy = sorted(del_dia, key=lambda o: (o["orden"], o["slug"]))
     abre = hoy[0]
     href = f"{raiz}ediciones/{abre['slug']}.html"
-    edicion = " · ".join((["Hoy"] + ([f"Edición {html.escape(abre['edicion'])}"] if abre["edicion"] else [])
+    edicion = " · ".join((["Última edición"] + ([f"Edición {html.escape(abre['edicion'])}"] if abre["edicion"] else [])
                           + [minutos_lectura(abre)]))
     bajada = entradilla(abre)
     temas = ""
@@ -1473,7 +1492,7 @@ def html_primera_plana(dias, raiz="", cuantas=12):
         b = entradilla(e)
         b = recortar(b, 220) if b else ""
         imagen = miniatura_grabado(e, raiz, False) if con_imagen else ""
-        ante = ("Hoy · " if e["fecha"] == fecha else "") + _ante_nota(e)
+        ante = ("Última · " if e["fecha"] == fecha else "") + _ante_nota(e)
         return f"""<li class="pp-nota{' pp-con-grabado' if imagen else ''}">
 {imagen}<p class="plana-ante">{ante}</p>
 <h3 class="plana-titulo"><a href="{h}">{html.escape(e['titulo'])}</a></h3>
@@ -1552,15 +1571,47 @@ def html_primera_plana(dias, raiz="", cuantas=12):
 </section>"""
 
 
-def pagina_portada(base, dias):
-    """Portada: directo a los titulares, como la primera plana de un periódico.
-    La cita de Spinoza y la explicación del proyecto viven en «¿Qué es esto?»."""
-    cuerpo = html_primera_plana(dias) if dias else '<p class="bajada">Todavía no hay ediciones.</p>'
+def pagina_diario(base, dias):
+    """diario.html: la primera plana de las ediciones diarias, en pausa desde
+    el 28 de diciembre de 2026 (antes era la portada del sitio)."""
+    cuerpo = ('<p class="bajada">El diario salió entre el 22 de septiembre y el 28 de diciembre de 2026. '
+              'Está en pausa: ahora Otra lectura <a href="index.html">explica cómo funcionan las cosas</a>.</p>\n')
+    cuerpo += html_primera_plana(dias) if dias else ""
+    return pagina(base, "El diario · Otra lectura",
+                  "Las ediciones diarias de Otra lectura, del 22 de septiembre al 28 de diciembre de 2026.",
+                  "", cuerpo, "/diario.html", seccion="diario")
+
+
+def pagina_explicacion(archivo, titulo, descripcion, ruta, ld, n_ediciones=0):
+    """Página de explicaciones/: trae su propio HTML; aquí se le ponen el título y los <meta>."""
+    visto = titulo if titulo == NOMBRE_SITIO else f"{titulo} · {NOMBRE_SITIO}"
+    imagen = f"og/{archivo}.png" if (EXPLICACIONES_DIR / "og" / f"{archivo}.png").exists() else "og.png"
+    meta = meta_etiquetas(html.escape(titulo), descripcion, ruta, "website" if ruta == "/" else "article",
+                          ld, imagen, descripcion)
+    meta = "\n".join(l for l in meta.split("\n") if 'name="theme-color"' not in l)
+    meta += ('\n<link rel="icon" href="favicon.ico" sizes="any">'
+             '\n<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">'
+             '\n<link rel="apple-touch-icon" href="apple-touch-icon.png">'
+             '\n<link rel="manifest" href="site.webmanifest">')
+    texto = (EXPLICACIONES_DIR / f"{archivo}.html").read_text(encoding="utf-8")
+    return (texto.replace("{{TITULO}}", html.escape(visto)).replace("{{META}}", meta)
+            .replace("{{EDICIONES}}", str(n_ediciones)))
+
+
+def escribir_explicaciones(n_ediciones):
+    shutil.copy(EXPLICACIONES_DIR / "comun.css", SITE / "explica.css")
+    shutil.copy(EXPLICACIONES_DIR / "comun.js", SITE / "explica.js")
+    if (EXPLICACIONES_DIR / "og").is_dir():
+        shutil.copytree(EXPLICACIONES_DIR / "og", SITE / "og", dirs_exist_ok=True)
     ld = {"@type": "WebSite", "name": NOMBRE_SITIO, "alternateName": "Otra Lectura",
-          "description": DESCRIPCION_SITIO, "slogan": FRASE_SITIO,
-          "inLanguage": "es-CO", "publisher": editor_ld()}
-    return pagina(base, "Otra lectura", DESCRIPCION_SITIO, "", cuerpo,
-                  "/", "website", ld, seccion="inicio")
+          "description": DESCRIPCION_SITIO, "inLanguage": "es-CO", "publisher": editor_ld()}
+    (SITE / "index.html").write_text(
+        pagina_explicacion("portada", NOMBRE_SITIO, DESCRIPCION_SITIO, "/", ld, n_ediciones), encoding="utf-8")
+    for slug, titulo, descripcion, fecha in EXPLICACIONES:
+        ld = {"@type": "Article", "headline": titulo, "description": descripcion, "datePublished": fecha,
+              "inLanguage": "es-CO", "author": editor_ld(), "publisher": editor_ld()}
+        (SITE / f"{slug}.html").write_text(
+            pagina_explicacion(slug, titulo, descripcion, f"/{slug}.html", ld), encoding="utf-8")
 
 
 def pagina_dia(base, fecha, del_dia, anterior, siguiente):
@@ -2252,7 +2303,8 @@ def main():
             pagina_edicion(base, e, ediciones), encoding="utf-8")
 
     dias = por_dia(ediciones)
-    (SITE / "index.html").write_text(pagina_portada(base, dias), encoding="utf-8")
+    (SITE / "diario.html").write_text(pagina_diario(base, dias), encoding="utf-8")
+    escribir_explicaciones(len(ediciones))
     (SITE / "compartir.html").write_text(pagina_compartir(base, dias), encoding="utf-8")
     (SITE / "archivo.html").write_text(pagina_archivo(base, dias, hilos), encoding="utf-8")
     (SITE / "decisiones.html").write_text(pagina_decisiones(base, ediciones), encoding="utf-8")
@@ -2273,7 +2325,8 @@ def main():
             pagina_categoria(base, de_categoria, c), encoding="utf-8")
 
     if SITIO_URL:
-        urls = [("/", ediciones[0]["fecha"] if ediciones else "")]
+        urls = [("/", EXPLICACIONES[0][3])]
+        urls += [(f"/{x[0]}.html", x[3]) for x in EXPLICACIONES] + [("/diario.html", "")]
         urls += [(f"/ediciones/{e['slug']}.html", e["ultimo_cambio"] or e["fecha"]) for e in ediciones]
         urls += [(f"/dias/{f}.html", "") for f, _ in dias]
         urls += [(f"/categorias/{c}.html", "") for c in CATEGORIAS_ACTIVAS]
@@ -2297,8 +2350,13 @@ def main():
     if SOBRE.exists():
         (SITE / "sobre.html").write_text(pagina_texto(
             base, SOBRE, "sobre.html", "¿Qué es esto?",
-            "Otra lectura: un sitio para entender temas de actualidad y de alto impacto, con "
-            "contexto, historia, soluciones y contrapeso.", seccion="sobre"), encoding="utf-8")
+            "Otra lectura explica con dibujos cómo funcionan las cosas que damos por sentadas.",
+            seccion="sobre"), encoding="utf-8")
+    if SOBRE_DIARIO.exists():
+        (SITE / "sobre-diario.html").write_text(pagina_texto(
+            base, SOBRE_DIARIO, "sobre-diario.html", "Cómo se hacía el diario",
+            "El método de las ediciones diarias de Otra lectura, de septiembre a diciembre de 2026.",
+            seccion="diario"), encoding="utf-8")
 
     candidatas = reunir_candidatas(ediciones, estados)
     (SITE / "candidatas.html").write_text(pagina_candidatas(base, candidatas, ediciones), encoding="utf-8")

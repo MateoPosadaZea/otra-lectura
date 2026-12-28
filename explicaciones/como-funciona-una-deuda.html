@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITULO}}</title>
+{{META}}
+<link rel="stylesheet" href="explica.css">
+<style>
+body{background:#f9cf4a}
+#esc{max-width:min(460px,52svh);margin:2px auto 0;overflow:visible}
+.caja .fila{display:flex;justify-content:space-between;align-items:baseline;gap:12px;text-align:left}
+#mes{white-space:nowrap}#parte{display:flex;height:16px;border-radius:8px;overflow:hidden;margin-top:12px;background:#4a3d9e}
+#parte i{background:#e8483a;display:block;height:100%}
+.leyenda{display:flex;justify-content:space-between;gap:14px;font-size:15px;line-height:1.3;margin-top:7px;text-align:left}.leyenda span+span{text-align:right}
+.leyenda b{display:block;font-weight:600}.r{color:#b92f22}.v{color:#4a3d9e}
+.caja label{display:block;text-align:left;margin-top:14px;font-weight:600}.caja .ctl{margin-top:0}
+#fin{text-align:left;min-height:3em}.bot{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.bot button{flex:1 1 130px}.bot .b2{background:#e9e4d9;color:var(--ink)}
+#caminos{background:#a9dcf0}.cam{margin-top:26px;display:grid;gap:22px}.cam b{font:400 28px/1.1 var(--serif)}
+.cam .lin{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.barra{display:flex;height:46px;margin-top:8px;border-radius:8px;overflow:hidden}.barra i{display:block;height:100%}.barra i:first-child{background:#4a3d9e}.barra i+i{background:#e8483a}
+.nota{font-size:15px;margin-top:20px}
+#bici{background:#fff}#bici .par{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,5vw,64px);align-items:center}
+#bici ul{margin:14px 0 0;padding-left:1.1em}#bici li{margin-top:8px}
+#casa{background:#0f4a3c;color:#fff}#casa .par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,5vw,64px);align-items:end;margin-top:26px}
+#edif{max-width:400px;margin:auto}#cols{display:flex;align-items:flex-end;gap:3px;height:210px}#cols div{flex:1;display:flex;flex-direction:column;height:100%;opacity:.42}#cols div.ya{opacity:1}
+#cols i{display:block;background:#ff8a72}#cols i+i{background:#ffe08a;flex:1}
+.eje{display:flex;justify-content:space-between;font-size:14px;margin-top:6px}#casa .leyenda{font-size:16px;margin:0 0 10px}#casa .r{color:#ff9f8a}#casa .v{color:#ffe08a}
+#tcasa{min-height:4.6em;margin-top:6px}#casa .dato{margin-top:24px}
+.nombres{background:#f7b9b2}
+@media(max-width:640px){#bici .par,#casa .par{grid-template-columns:minmax(0,1fr)}#edif{max-width:300px}#cols{height:150px}}
+</style></head><body>
+<section class="heroe"><div class="in">
+<a class="marca" href="index.html">Otra Lectura</a>
+<h1>¿Cómo funciona una deuda?</h1>
+<p class="sub">Una deuda es un bicho peludo que vive en tu casa. Cada mes le crece el pelo.</p>
+<svg id="esc" viewBox="0 0 420 300" role="img" aria-label="Una niña junto a un bicho morado y peludo. El tamaño del bicho es lo que se debe; el pelo que le crece cada mes es el interés."></svg>
+<div class="caja">
+<div class="fila"><span class="cifra">Debes <span id="debe"></span></span><span id="mes"></span></div>
+<div id="parte" aria-hidden="true"><i></i></div>
+<div class="leyenda"><span class="r"><b id="pi"></b>le corta el pelo</span><span class="v"><b id="pc"></b>achica al bicho</span></div>
+<label for="q">Le pagas <span id="cuo"></span> pesos al mes</label>
+<div class="ctl"><input type="range" id="q" min="20000" max="200000" step="5000" value="50000"></div>
+<p id="fin" aria-live="polite"></p>
+<div class="bot"><button id="uno">Pasar un mes</button><button id="todo" class="b2">Ver el final</button></div>
+</div></div></section>
+<section id="caminos"><div class="in">
+<h2>El mismo bicho, tres caminos</h2>
+<p>Los tres pidieron prestado un millón. Lo morado es lo que les prestaron. Lo rojo, todo el pelo que tuvieron que cortar.</p>
+<div class="cam" id="cam"></div>
+<p class="nota">Ejemplo con un interés de 2&nbsp;% al mes, sin seguros ni otros cobros.</p>
+</div></section>
+<section id="bici"><div class="in par">
+<svg viewBox="0 0 420 300" role="img" aria-label="Una bicicleta roja con una etiqueta que dice «prestada»">
+<ellipse cx="205" cy="272" rx="180" ry="10" fill="#1c1a17" opacity=".1"/>
+<g fill="none" stroke="#1c1a17" stroke-width="9"><circle cx="100" cy="200" r="66"/><circle cx="312" cy="200" r="66"/></g>
+<g stroke="#b9b2a6" stroke-width="2.5"><path d="M100 134v132M34 200h132M53 153l94 94M147 153l-94 94M312 134v132M246 200h132M265 153l94 94M359 153l-94 94"/></g>
+<g fill="none" stroke="#e8483a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M100 200l56-104h118L196 200Z"/><path d="M156 96l40 104M312 200L266 66"/></g>
+<path d="M126 82h58" stroke="#1c1a17" stroke-width="15" stroke-linecap="round"/><path d="M266 66q30-10 44 8" fill="none" stroke="#1c1a17" stroke-width="10" stroke-linecap="round"/>
+<circle cx="196" cy="200" r="19" fill="#1c1a17"/><path d="M196 200l22 34h16M196 200l-20-32h-16" stroke="#1c1a17" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="196" cy="200" r="6" fill="#fff"/><circle cx="312" cy="200" r="7" fill="#1c1a17"/><circle cx="100" cy="200" r="7" fill="#1c1a17"/>
+<path d="M214 96l-8 26" stroke="#1c1a17" stroke-width="3"/><g transform="rotate(-6 214 142)"><rect x="152" y="120" width="116" height="42" rx="8" fill="#f9cf4a"/><text x="210" y="149" text-anchor="middle" font-family="Instrument Serif,serif" font-size="27" fill="#1c1a17">prestada</text></g>
+</svg>
+<div><h2>¿Y por qué le crece pelo?</h2>
+<p>Porque el dinero prestado se alquila, como una bicicleta. Ese alquiler se llama interés. Quien presta lo cobra por tres cosas:</p>
+<ul><li>Mientras tú la usas, esa persona va a pie.</li><li>Puede que no se la devuelvas.</li><li>Cuando vuelva, valdrá un poco menos: con la misma cantidad de dinero se compran menos cosas.</li></ul></div>
+</div></section>
+<section id="casa"><div class="in">
+<h2>Una casa que se compra ladrillo a ladrillo</h2>
+<p>Ahora un bicho grande: 100 millones para una casa, a 20 años. La cuota es siempre igual, pero por dentro cambia. Mueve los años.</p>
+<div class="par"><svg id="edif" viewBox="0 0 400 330" role="img" aria-label="Una casa de cien ladrillos que se va llenando a medida que se paga"></svg>
+<div><div class="leyenda"><span class="r"><b>Pelo</b>intereses</span><span class="v"><b>Ladrillos</b>lo que achica la deuda</span></div>
+<div id="cols" role="img" aria-label="Reparto de la cuota en cada uno de los 20 años: al comienzo casi todo son intereses y al final casi todo es casa"></div><div class="eje"><span>año 1</span><span>año 10</span><span>año 20</span></div></div></div>
+<div class="dato"><div id="ano" class="cifra"></div><p id="tcasa" aria-live="polite"></p>
+<div class="ctl"><input type="range" id="y" min="0" max="20" step="1" value="5" aria-label="Años que llevas pagando"></div></div>
+<p class="nota">Ejemplo con un interés de 1&nbsp;% al mes y cuota fija de 1.101.086 pesos, sin seguros.</p>
+</div></section>
+<section class="nombres"><div class="in">
+<h2>Los nombres de verdad</h2>
+<dl><div><dt>El bicho es el capital</dt><dd>Lo que te prestaron y todavía no has devuelto. También le dicen saldo.</dd></div>
+<div><dt>El pelo es el interés</dt><dd>Crece según el tamaño del bicho: bicho grande, mucho pelo. Por eso al comienzo se va tanto en cortarlo.</dd></div>
+<div><dt>Qué tan rápido crece es la tasa</dt><dd>En Colombia tiene un tope que se llama usura. En diciembre de 2026 es de 29,27&nbsp;% al año para la mayoría de los créditos de consumo.</dd></div>
+<div><dt>Lo que pagas cada mes es la cuota</dt><dd>Primero corta el pelo del mes. Solo lo que sobra achica al bicho.</dd></div>
+<div><dt>Pagar de más es un abono a capital</dt><dd>Como el pelo ya está cortado, todo ese dinero achica al bicho. Desde ahí le crece menos.</dd></div>
+<div><dt>Cuánto tiempo vive contigo es el plazo</dt><dd>Más plazo, cuota más pequeña y más meses de pelo.</dd></div></dl>
+<p class="chico">Dónde se queda corto el cuento: los créditos reales suelen traer seguros y otros cobros. Los de vivienda en UVR cambian con la inflación. Y si alguien deja de pagar aparecen los intereses de mora, que son otra historia. Un 2&nbsp;% al mes equivale a 26,8&nbsp;% al año, no a 24&nbsp;%, porque se calcula mes sobre mes.</p>
+<p class="chico">Fuentes: las cuentas son nuestras, con la fórmula de cuota fija. Sobre cómo se reparte la cuota: <a href="https://www.superfinanciera.gov.co/11269">Superintendencia Financiera</a> y <a href="https://blog.bancolombia.com/educacion-financiera/como-pagar-menos-intereses-en-un-credito-hipotecario/">Bancolombia</a>. Sobre la usura de diciembre de 2026: <a href="https://www.ambitojuridico.com/noticias/comercial/tasa-de-usura-para-diciembre-sera-de-2927">Ámbito Jurídico</a>.</p>
+</div></section>
+<footer><div class="in"><a class="marca" href="index.html">Otra Lectura</a><a href="como-nos-dormimos.html">Siguiente: ¿Cómo nos dormimos?</a><a href="sobre.html">¿Qué es esto?</a></div></footer>
+<script src="explica.js"></script>
+<script>
+{
+const D=1e6,I=.02,TOPE=120;
+const paga=(b,q)=>{const i=b*I,p=Math.min(q,b+i);return{i,p,c:p-i,b:Math.max(0,b+i-p)}};
+const todo=q=>{let b=D,n=0,t=0;while(b>.5&&n<TOPE){const x=paga(b,q);b=x.b;t+=x.p;n++}return{n,t,vivo:b>.5}};
+const tiempo=n=>{const a=Math.floor(n/12),m=n%12,A=a?a+(a>1?' años':' año'):'',M=m?m+(m>1?' meses':' mes'):'';return A&&M?A+' y '+M:A||M};
+let b=D,n=0,pagado=0,ult=null,raf=0,auto=false;
+const radio=b=>b<1?0:112*Math.sqrt(b/D);
+function escena(r,h,corte){
+ const lleno=r>0,x=mix(300,262,cl(r/112));
+ $('esc').innerHTML=`<path d="M-600 286H1020v14H-600Z" fill="#e3b52f"/><g transform="translate(-22 116) scale(.44)">${nina('q',{pelo:1,d:0,lvl:0})}</g>${lleno?`<g transform="translate(${x} 288)">${bicho(r,h)}</g>`:`<text x="276" y="250" text-anchor="middle" font-family="Instrument Serif,serif" font-size="40" fill="#1c1a17">Se fue</text>`}${corte?tijera(x-r-46+corte*r*.9,286-r*1.98+Math.pow(corte-.5,2)*r*1.6,8+14*Math.abs(Math.sin(corte*14))):''}`;
+}
+const reposo=()=>escena(radio(b),b*I/D*300+3);
+function cifras(){
+ const q=+$('q').value,x=b>.5?paga(b,q):ult||paga(D,q),t=todo(q);
+ $('debe').textContent=pesos(b);$('mes').textContent=n?'Mes '+n:'Hoy';$('cuo').textContent=pesos(q);
+ $('q').setAttribute('aria-valuetext',pesos(q)+' pesos');
+ $('parte').firstElementChild.style.width=x.i/x.p*100+'%';$('pi').textContent=pesos(x.i);$('pc').textContent=pesos(x.c);
+ $('fin').textContent=b<=.5?`Se fue en ${tiempo(n)}. Pagaste ${pesos(pagado)} pesos por el millón.`:n>=TOPE?`Pasaron ${tiempo(n)}, pagaste ${pesos(pagado)} pesos y el bicho sigue igual.`:n&&n<1e3?`Llevas pagados ${pesos(pagado)} pesos.`:t.vivo?'Solo alcanza para cortar el pelo. Así, el bicho no se va nunca.':`Así se va en ${tiempo(t.n)}, y en total pagas ${pesos(t.t)} pesos.`;
+ $('uno').textContent=b<=.5||n>=TOPE?'Empezar otra vez':'Pasar un mes';$('todo').hidden=b<=.5||n>=TOPE;
+}
+const cero=()=>{cancelAnimationFrame(raf);raf=0;auto=false;b=D;n=0;pagado=0;ult=null;$('todo').textContent='Ver el final';cifras();reposo()};
+const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function pasar(){
+ const q=+$('q').value,x=paga(b,q),b0=b,dur=auto?Math.max(45,1300*Math.pow(.74,n)):1500,ini=performance.now(),base=b0*I/D*300+3,g=42*Math.sqrt(b0/D);
+ const cerrar=()=>{b=x.b<.5?0:x.b;n++;pagado+=x.p;ult=x;raf=0;cifras();reposo();if(auto&&b>0&&n<TOPE)pasar();else{auto=false;$('todo').textContent='Ver el final'}};
+ if(quieto)return cerrar();
+ const f=t=>{const k=(t-ini)/dur;if(k>=1)return cerrar();
+  if(k<.4)escena(radio(b0),base+g*k/.4);else if(k<.68){const c=(k-.4)/.28;escena(radio(b0),base+g*(1-c),dur>200?Math.max(.01,c):0)}else escena(radio(mix(b0,x.b,(k-.68)/.32)),base);
+  raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f);
+}
+$('uno').onclick=()=>{if(b<=.5||n>=TOPE)return cero();if(raf)return;pasar()};
+$('todo').onclick=()=>{if(auto){auto=false;$('todo').textContent='Ver el final';return}auto=true;$('todo').textContent='Parar';if(!raf)pasar()};
+$('q').oninput=cero;cero();
+$('cam').innerHTML=[100000,50000,25000].map(q=>{const t=todo(q),max=todo(25000).t;return`<div><div class="lin"><b>${pesos(q)} al mes</b><span>${tiempo(t.n)} · paga ${pesos(t.t)} en total</span></div><div class="barra" role="img" aria-label="Un millón prestado y ${pesos(t.t-D)} pesos de intereses"><i style="width:${D/max*100}%"></i><i style="width:${(t.t-D)/max*100}%"></i></div></div>`}).join('');
+// La casa: 100 millones, 1 % al mes, 240 cuotas iguales.
+const C=1e8,R=.01,N=240,Q=C*R/(1-Math.pow(1+R,-N)),A=[];{let s=C;for(let a=0;a<20;a++){let i=0,c=0;for(let m=0;m<12;m++){const x=s*R;i+=x;c+=Q-x;s-=Q-x}A.push({i,c,s:Math.max(0,s)})}}
+$('cols').innerHTML=A.map(a=>`<div><i style="height:${a.i/(a.i+a.c)*100}%"></i><i></i></div>`).join('');
+function casa(){
+ const y=+$('y').value,s=y?A[y-1].s:C,p=(1-s/C)*100,int=A.slice(0,y).reduce((t,a)=>t+a.i,0),k=Math.round(p);
+ let l='';for(let i=0;i<100;i++){const f=Math.floor(i/10),c=i%10;l+=`<rect x="${82+c*24}" y="${300-f*17.5}" width="21.5" height="15" rx="2" fill="${i<k?(i*7%5?'#ffe08a':'#f5cb5c'):'#1c5c4d'}"/>`}
+ $('edif').innerHTML=`<path d="M0 318h400v12H0Z" fill="#0a372d"/><path d="M280 78V34h30v66Z" fill="${k>=100?'#e8483a':'#1c5c4d'}"/><path d="M58 138L201 28 344 138Z" fill="${k>=100?'#e8483a':'#1c5c4d'}"/>${l}<path d="M58 138L201 28 344 138" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M78 140V318H324V140" fill="none" stroke="#fff" stroke-width="5"/>`;
+ [...$('cols').children].forEach((e,i)=>e.className=i<y?'ya':'');
+ $('ano').textContent=y?`Año ${y}: ${k} de 100 ladrillos`:'El primer día';
+ $('tcasa').textContent=!y?'Ya vives ahí, pero todavía debes la casa entera.':y==20?`Ya no debes nada. Pagaste ${pesos(Q*N/1e6)} millones por los 100 que te prestaron.`:`Has pagado ${pesos(Q*12*y/1e6)} millones. De esos, ${pesos(int/1e6)} se fueron en intereses y ${pesos((C-s)/1e6)} en ladrillos.`;
+}
+$('y').oninput=casa;casa();
+}
+</script></body></html>

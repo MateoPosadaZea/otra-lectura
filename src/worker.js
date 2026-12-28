@@ -134,7 +134,7 @@ async function recibirAjuste(request, env) {
         "Los cambios no quedaron registrados. Inténtelo de nuevo en unos minutos.", volver);
     }
     return respuesta(200, "¡Gracias!",
-      `Recibimos ${n === 1 ? "su cambio" : `sus ${n} cambios`}. Se aplican en la próxima hora y aparecerán publicados en el sitio.`, volver);
+      `Recibimos ${n === 1 ? "su cambio" : `sus ${n} cambios`}. Lo revisamos antes de publicarlo.`, volver);
   }
 
   // Una tanda de notas (panel con JavaScript) o una sola (formulario sin JS).
@@ -201,7 +201,7 @@ async function recibirAjuste(request, env) {
   }
   const cuantas = notas.length === 1 ? "Recibimos su nota" : `Recibimos sus ${notas.length} notas`;
   return respuesta(200, "¡Gracias!",
-    `${cuantas}. Se revisan en la próxima hora (entre las 6 a. m. y las 10 p. m.) y los cambios aparecerán publicados en el sitio.`, volver);
+    `${cuantas}. Lo revisamos antes de publicar cualquier cambio.`, volver);
 }
 
 // Verifica el token de Turnstile con Cloudflare.

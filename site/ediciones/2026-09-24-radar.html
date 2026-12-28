@@ -46,7 +46,7 @@
 </div>
 <div class="barra">
 <nav class="principal" aria-label="Secciones">
-<ul><li><a href="../index.html">Inicio</a></li><li><a href="../categorias/economia.html">Economía</a></li><li><a href="../categorias/salud.html">Salud</a></li><li><a href="../categorias/ambiente.html">Ambiente</a></li><li><a href="../categorias/sociedad.html">Sociedad</a></li><li><a href="../categorias/ciencia.html">Ciencia</a></li><li><a href="../categorias/tecnologia.html">Tecnología</a></li><li><a href="../buscar.html">Buscar</a></li><li><a href="../sobre.html">¿Qué es esto?</a></li></ul>
+<ul><li><a href="../index.html">Inicio</a></li><li><a href="../diario.html">El diario</a></li><li><a href="../categorias/economia.html">Economía</a></li><li><a href="../categorias/salud.html">Salud</a></li><li><a href="../categorias/ambiente.html">Ambiente</a></li><li><a href="../categorias/sociedad.html">Sociedad</a></li><li><a href="../categorias/ciencia.html">Ciencia</a></li><li><a href="../categorias/tecnologia.html">Tecnología</a></li><li><a href="../buscar.html">Buscar</a></li><li><a href="../sobre.html">¿Qué es esto?</a></li></ul>
 </nav>
 <div class="acciones">
 <button class="corregir" type="button" hidden>Corregir</button>
@@ -397,7 +397,7 @@ mecanismo claro, solución medible fuera de Colombia y geografía variada.</p>
 <footer class="sitio">
 <p><a class="cabezote" href="../index.html">Otra Lectura</a></p>
 <p>Apostando por una ciudadanía informada.</p>
-<p class="pie-enlaces"><a href="../archivo.html">Días anteriores</a> · <a href="../decisiones.html">Decisiones</a> · <a href="../memoria.html">Memoria</a> · <a href="../buscar.html">Buscar</a> · <a href="../sobre.html">¿Qué es esto?</a></p>
+<p class="pie-enlaces"><a href="../diario.html">El diario</a> · <a href="../archivo.html">Días anteriores</a> · <a href="../decisiones.html">Decisiones</a> · <a href="../memoria.html">Memoria</a> · <a href="../buscar.html">Buscar</a> · <a href="../sobre.html">¿Qué es esto?</a></p>
 <p class="pie-enlaces"><a href="https://www.instagram.com/otralectura.co/" rel="me">Instagram: @otralectura.co</a></p>
 <p class="pie-enlaces"><a href="#">↑ Volver arriba</a></p>
 <p class="pie-credito">Creado por <a href="https://mattriz.com">Mattriz</a></p>
@@ -786,7 +786,7 @@ mecanismo claro, solución medible fuera de Colombia y geografía variada.</p>
         enviando = false;
         if (res[0] === 200) {
           lista.forEach(function (el) { el.dataset.orig = texto(el); el.dataset.html = el.innerHTML; });
-          pintar("Guardado. Queda publicado en la próxima hora.");
+          pintar("Guardado. Lo revisamos antes de publicarlo.");
         } else if (res[0] === 401) {
           escribir("notas-clave", "");
           pedirCred("Usuario o contraseña incorrectos. Sus cambios siguen aquí.");
