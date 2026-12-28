@@ -40,3 +40,19 @@ function bicho(r,h){
 }
 const tijera=(x,y,ab)=>`<g transform="translate(${x} ${y})"><g transform="rotate(${ab})"><path d="M-6-3L78-9 80 0Z" fill="#dfe6ea"/><circle cx="-22" cy="7" r="14" fill="none" stroke="#2f8f83" stroke-width="8"/></g><g transform="rotate(${-ab})"><path d="M-6 3L78 9 80 0Z" fill="#fff"/><circle cx="-22" cy="-7" r="14" fill="none" stroke="#2f8f83" stroke-width="8"/></g><circle r="4" fill="#1c1a17"/></g>`;
 const pesos=n=>Math.round(n).toLocaleString('es-CO');
+// Personas mayores, en el mismo cuadro de la niña (400 de ancho). tipo: 'bigote' o 'gafas'
+function adulto(o){
+ const {piel:p,sombra:s,pelo:h,camisa:c,tipo}=o,b=tipo=='bigote';
+ return `${b?'':`<circle cx="200" cy="92" r="40" fill="${h}"/>`}
+ <path d="M172 330h56v40h-56Z" fill="${s}"/><path d="M70 400c4-38 48-46 102-48q28 20 56 0c54 2 98 10 102 48Z" fill="${c}"/>${b?'':'<path d="M172 352l28 46 28-46" fill="#fff"/>'}
+ <circle cx="100" cy="256" r="19" fill="${p}"/><circle cx="300" cy="256" r="19" fill="${s}"/>
+ <path d="M102 190q0-70 98-70t98 70v62c0 62-46 98-98 98s-98-36-98-98Z" fill="${p}"/><path d="M298 190v62c0 62-46 98-98 98 44-14 72-50 72-98V136q26 18 26 54Z" fill="${s}" opacity=".45"/>
+ ${b?`<path d="M96 238c-14-70 8-126 104-128s118 58 104 128l-14-6q-4-44-22-62-68 18-136 0-18 18-22 62Z" fill="${h}"/>`:`<path d="M94 250c-10-84 20-144 106-144s116 60 106 144l-14-22c-10-40-60-62-92-70-32 8-82 30-92 70Z" fill="${h}"/>`}
+ ${[158,242].map(x=>`<ellipse cx="${x}" cy="258" rx="19" ry="18" fill="#fff"/><circle cx="${x}" cy="260" r="10.5" fill="${pelo}"/><circle cx="${x+4}" cy="256" r="3.5" fill="#fff"/>`).join('')}
+ ${b?`<path d="M140 228q18-10 34 0M226 228q18-10 34 0" stroke="${h}" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M200 292q-14-14-34-4-16 8-26 2 6 24 34 22 18-2 26-10 8 8 26 10 28 2 34-22-10 6-26-2-20-10-34 4Z" fill="${h}"/><path d="M186 322q14 9 28 0" fill="none" stroke="#5e2a20" stroke-width="5" stroke-linecap="round"/>`:`<g fill="none" stroke="#e8483a" stroke-width="7"><circle cx="158" cy="258" r="31"/><circle cx="242" cy="258" r="31"/><path d="M189 254q11-8 22 0M127 252l-22-6M273 252l22-6"/></g><path d="M176 312q24 18 48 0" fill="none" stroke="#5e2a20" stroke-width="5" stroke-linecap="round"/>`}
+ <path d="M192 282q8 8 16 0" fill="none" stroke="${s}" stroke-width="5" stroke-linecap="round"/>`;
+}
+const JULIO={piel:'#e3a981',sombra:'#c98a62',pelo:'#8b8680',camisa:'#f0a52e',tipo:'bigote'},NOTARIA={piel:'#8a5638',sombra:'#6f4129',pelo:'#1f1614',camisa:'#4a3d9e',tipo:'gafas'};
+// Edificio de w por h apoyado en y=0; ventana(i) devuelve el dibujo de cada ventana de 40x40
+const edificio=(w,pisos,col,ventana)=>{let s=`<path d="M${-w/2} 0V${-pisos*52-16}H${w/2}V0Z" fill="#e8483a"/><path d="M${w/2-14} 0V${-pisos*52-16}H${w/2}V0Z" fill="#c73a2d"/><path d="M${-w/2-8} ${-pisos*52-26}h${w+16}v14h${-w-16}Z" fill="#fff"/>`;
+ for(let p=0;p<pisos;p++)for(let c=0;c<col;c++)s+=`<g transform="translate(${-w/2+(w-14)*(c+.5)/col-20} ${-p*52-50})">${ventana(p*col+c)}</g>`;return s};

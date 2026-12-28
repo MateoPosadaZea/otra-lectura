@@ -10,19 +10,22 @@ header .marca{font-size:clamp(46px,9vw,84px);margin:0;padding:0}header h1{margin
 .muro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
 .muro a{display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;text-align:center;padding:34px 18px 0;overflow:hidden}
 .muro h2{font-size:clamp(38px,5.4vw,60px)}.muro p{margin:8px auto 0}.muro svg{max-width:460px;margin:22px auto 0}.muro a:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em}
-.uno{background:#8fd8ea}.dosb{background:#f9cf4a}
+.tres{background:#a5dcb9;grid-column:1/-1}.muro .tres svg{max-width:660px;overflow:visible}.uno{background:#8fd8ea}.dosb{background:#f9cf4a}
 #sigue{background:#f3a6a0}#sigue ul{list-style:none;padding:0;margin:20px 0 0;font:400 clamp(27px,4.4vw,38px)/1.15 var(--serif)}#sigue li{text-wrap:balance;padding:12px 0;border-top:1.5px solid var(--ink)}
 @media(max-width:700px){.muro{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header><a class="marca" href="index.html">Otra Lectura</a><h1>Cómo funcionan las cosas que damos por sentadas, explicadas con dibujos.</h1></header>
 <main><div class="muro">
+<a class="tres" href="como-se-compra-un-apartamento.html"><div><h2>¿Cómo se compra un apartamento?</h2><p>Lo que cambia es un nombre en un libro.</p></div><svg id="a" viewBox="0 0 640 300" aria-hidden="true"></svg></a>
 <a class="uno" href="como-nos-dormimos.html"><div><h2>¿Cómo nos dormimos?</h2><p>Tu cabeza es un frasco que se llena de arena.</p></div><svg id="s" viewBox="0 60 400 330" aria-hidden="true"></svg></a>
 <a class="dosb" href="como-funciona-una-deuda.html"><div><h2>¿Cómo funciona una deuda?</h2><p>Un bicho peludo vive en tu casa.</p></div><svg id="d" viewBox="0 0 400 330" aria-hidden="true"></svg></a>
 </div>
 <section id="sigue"><div class="in"><h2>Las que siguen</h2>
-<ul><li>¿Cómo se compra un apartamento?</li><li>¿Cómo llega la luz a Barranquilla?</li><li>¿Qué le hace el ejercicio a tu cuerpo?</li><li>¿Cómo funciona la economía de un país?</li></ul></div></section></main>
+<ul><li>¿Cómo llega la luz a Barranquilla?</li><li>¿Qué le hace el ejercicio a tu cuerpo?</li><li>¿Cómo funciona la economía de un país?</li></ul></div></section></main>
 <footer><div class="in"><a class="marca" href="index.html">Otra Lectura</a><a href="sobre.html">¿Qué es esto?</a><a href="index.html">El periódico</a><a href="https://www.instagram.com/otralectura.co/" rel="me">Instagram</a><a href="https://mattriz.com">Creado por Mattriz</a></div></footer>
 <script src="explica.js"></script>
 <script>
+const vt=i=>`<rect width="40" height="38" rx="3" fill="${i==4?'#ffe08a':'#8b2a20'}"/>${i==4?'<text x="20" y="27" text-anchor="middle" font-family="Instrument Serif,serif" font-size="24">302</text>':''}`;
+$('a').innerHTML=`<path d="M-900 282H1540v30H-900Z" fill="#7cc297"/><g transform="translate(320 290)">${edificio(170,4,3,vt)}</g><g transform="translate(18 62) scale(.6)">${nina('x',{pelo:1,d:0,lvl:0})}</g><g transform="translate(386 62) scale(.6)">${adulto(JULIO)}</g>`;
 $('s').innerHTML=nina('p',{lvl:.72,d:.12});$('d').innerHTML=`<g transform="translate(200 326)">${bicho(128,20)}</g>`;
 </script></body></html>

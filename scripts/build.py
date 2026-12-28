@@ -52,6 +52,9 @@ SECCION_COSAS = ("como-funcionan-las-cosas", "Cómo funcionan las cosas",
                  "para que las entienda un niño.")
 EXPLICACIONES_DIR = RAIZ / "explicaciones"
 EXPLICACIONES = [  # (slug, título, descripción, fecha), la más nueva primero
+    ("como-se-compra-un-apartamento", "¿Cómo se compra un apartamento?",
+     "Un apartamento no se puede pasar de mano en mano. Lo que cambia es un nombre en un libro. "
+     "Mira en qué momento pasa a ser tuyo.", "2026-12-28"),
     ("como-funciona-una-deuda", "¿Cómo funciona una deuda?",
      "Una deuda es un bicho peludo que vive en tu casa. Mira cómo le crece el pelo cada mes "
      "y por qué al comienzo casi toda la cuota se va en intereses.", "2026-12-28"),
