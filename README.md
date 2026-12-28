@@ -1,12 +1,11 @@
 # Otra lectura
 
-Desde el 28 de diciembre de 2026 el sitio explica con dibujos cómo funcionan
-las cosas. Cada explicación es `explicaciones/<slug>.html`, con estilos y
-dibujos compartidos en `comun.css` y `comun.js`, e imagen para compartir en
-`og/<slug>.png`. Para sumar una: crear el archivo, agregarla a `EXPLICACIONES`
-en `scripts/build.py` y enlazarla en `explicaciones/portada.html`.
-El diario está en pausa; lo que sigue describe sus ediciones, que quedan en
-`diario.html` con sus direcciones de siempre.
+Además del periódico, el sitio tiene una sección aparte, «Cómo funcionan las
+cosas» (`como-funcionan-las-cosas.html`), que explica temas con dibujos. Cada
+explicación es `explicaciones/<slug>.html`, con estilos y dibujos compartidos
+en `comun.css` y `comun.js`, e imagen para compartir en `og/<slug>.png`. Para
+sumar una: crear el archivo, agregarla a `EXPLICACIONES` en `scripts/build.py`
+y enlazarla en `explicaciones/como-funcionan-las-cosas.html`.
 
 Archivo estático de las ediciones del radar de noticias. El contenido vive en
 `ediciones/*.md`; `site/` es HTML generado a partir de ahí y no se edita a mano.

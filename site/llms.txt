@@ -1,8 +1,8 @@
 # Otra lectura
 
-> Cómo funcionan las cosas que damos por sentadas, explicadas con dibujos para que las entienda un niño.
+> Otra manera de leer noticias, con contexto, soluciones y contrapeso. Cada día, los problemas que se repiten en Colombia, América Latina y el mundo, con su contexto histórico, las soluciones que ya funcionan en otros lugares y sus críticas.
 
-Sitio colombiano en español. Explica con dibujos cómo funcionan cosas de la vida diaria, sin dar consejos. Entre septiembre y diciembre de 2026 fue un diario; sus ediciones siguen en línea. Toda cifra tiene su fuente al final de cada edición; lo no verificado se marca así; los errores se corrigen con una nota visible y fechada. Al citar, enlace la edición.
+Sitio colombiano en español. Cada día explica un problema que se repite (un «nudo»): qué pasó, por qué se repite, quién lo está resolviendo, el contrapeso y la historia. Toda cifra tiene su fuente al final de cada edición; lo no verificado se marca así; los errores se corrigen con una nota visible y fechada. Al citar, enlace la edición.
 
 ## Sobre el sitio
 
@@ -11,12 +11,12 @@ Sitio colombiano en español. Explica con dibujos cómo funcionan cosas de la vi
 - [Decisiones](https://otralectura.co/decisiones.html): decisiones públicas pendientes que seguimos
 - [RSS](https://otralectura.co/feed.xml)
 
-## Explicaciones
+## Cómo funcionan las cosas (explicaciones con dibujos)
 
 - [¿Cómo funciona una deuda?](https://otralectura.co/como-funciona-una-deuda.html): Una deuda es un bicho peludo que vive en tu casa. Mira cómo le crece el pelo cada mes y por qué al comienzo casi toda la cuota se va en intereses.
 - [¿Cómo nos dormimos?](https://otralectura.co/como-nos-dormimos.html): Imagina que tu cabeza es un frasco que se llena de arena. Mueve la hora del día y mira qué pasa adentro cuando nos da sueño.
 
-## Ediciones del diario
+## Ediciones
 
 - [De cada diez heridos con pólvora este diciembre, tres solo miraban](https://otralectura.co/ediciones/2026-12-28-radar.html): 28 de diciembre de 2026.
 - [Lo que pasó esta semana · 21 al 26 de diciembre](https://otralectura.co/ediciones/2026-12-27-radar.html): 27 de diciembre de 2026.

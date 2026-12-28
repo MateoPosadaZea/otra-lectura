@@ -2291,3 +2291,9 @@ main:has(> .primera) {
 .cap-t { --cap: url("capitulares/t.png"); }
 .cap-v { --cap: url("capitulares/v.png"); }
 .cap-z { --cap: url("capitulares/z.png"); }
+
+/* Menú en una sola línea aunque lleve «Cómo funcionan las cosas». */
+@media (min-width: 1000px) and (max-width: 1240px) {
+  nav.principal ul { column-gap: .85rem; }
+  nav.principal li a { letter-spacing: .05em; }
+}
