@@ -17,6 +17,7 @@ inválido, si una fuente no tiene url o si un slug de seguimiento no
 resuelve a ninguna edición anterior.
 """
 
+import hashlib
 import html
 import json
 import re
@@ -1600,6 +1601,10 @@ def pagina_explicacion(archivo, titulo, descripcion, ruta, ld, tipo="article"):
              '\n<link rel="apple-touch-icon" href="apple-touch-icon.png">'
              '\n<link rel="manifest" href="site.webmanifest">')
     texto = (EXPLICACIONES_DIR / f"{archivo}.html").read_text(encoding="utf-8")
+    # La versión evita que un navegador use dibujos o estilos viejos con una página nueva.
+    for nombre, fuente in (("explica.css", "comun.css"), ("explica.js", "comun.js")):
+        version = hashlib.sha256((EXPLICACIONES_DIR / fuente).read_bytes()).hexdigest()[:8]
+        texto = texto.replace(f'"{nombre}"', f'"{nombre}?v={version}"')
     return (texto.replace("{{TITULO}}", html.escape(f"{titulo} · {NOMBRE_SITIO}")).replace("{{META}}", meta))
 
 
