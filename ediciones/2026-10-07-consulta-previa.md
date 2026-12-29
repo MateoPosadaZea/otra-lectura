@@ -13,8 +13,8 @@ decisiones:
     que: "Digitalizar e inventariar las consultas previas represadas, expedir la directiva presidencial anunciada y radicar el proyecto de ley que cambiaría el procedimiento, incluido el test de proporcionalidad."
     plazo: 2027-01-04
     estado: pendiente
-    nota: "El ministro Rodrigo Lara anunció el plan el 5 y 6 de octubre: inventario en 30 días, tableros de control en 60 y una reducción sustancial del represamiento en 90. El plazo es nuestra cuenta de 90 días; no encontramos fecha para la directiva ni para el proyecto de ley."
-    revisada: 2026-10-16
+    nota: "El ministro Rodrigo Lara anunció el plan el 5 y 6 de octubre: inventario en 30 días, tableros de control en 60 y una reducción sustancial del represamiento en 90. El plazo es nuestra cuenta de 90 días; no encontramos fecha para la directiva ni para el proyecto de ley. La directiva se expidió el 14 de octubre (Directiva 06 de 2026). Al 29 de diciembre no encontramos el inventario ni la radicación del proyecto de ley; según La Silla Vacía, el Gobierno empezó a mostrar un borrador."
+    revisada: 2026-12-29
 actualizaciones:
   - fecha: 2026-10-16
     nudo: consulta-previa-represada
