@@ -12,7 +12,8 @@ decisiones:
     quien: "Gobierno nacional (Ministerio del Interior), que debe presentar el proyecto, y Congreso, que lo aprueba como ley orgánica"
     que: "Presentar y aprobar la ley de competencias, que define qué hace cada nivel del Estado con el aumento de las transferencias a las regiones (Sistema General de Participaciones) aprobado en 2024. Por esa vía podría entrar una regla que reparta parte del dinero de la educación según cuánto mejoran los niños más rezagados."
     estado: pendiente
-    nota: "La reforma constitucional del Sistema General de Participaciones (Acto Legislativo 03 de 2024) condiciona el aumento a esta ley. El gobierno anterior radicó un proyecto; en agosto de 2026 el nuevo Gobierno anunció que lo retiraría y que presentaría uno nuevo, junto con una ley de experimentación territorial. Al 7 de noviembre no encontramos fecha de radicación."
+    nota: "La reforma constitucional del Sistema General de Participaciones (Acto Legislativo 03 de 2024) condiciona el aumento a esta ley. El gobierno anterior radicó un proyecto; en agosto de 2026 el nuevo Gobierno anunció que lo retiraría y que presentaría uno nuevo, junto con una ley de experimentación territorial. Al 7 de noviembre no encontramos fecha de radicación. Al 1 de enero de 2027 tampoco."
+    revisada: 2027-01-01
 grabado:
   - archivo: "2026-11-07-imaginemos-colegios.webp"
     pie: "Una escuela de aldea en Inglaterra: una maestra mayor toma la lección a una niña junto a la chimenea, en un grabado del Illustrated London News (9 de agosto de 1856)"

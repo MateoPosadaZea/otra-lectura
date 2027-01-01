@@ -10,13 +10,17 @@ seguimiento: []
 correcciones:
   - fecha: 2026-09-30
     texto: "Reescribimos la edición en un lenguaje más sencillo, con frases cortas y ejemplos cotidianos. Los datos y las fuentes son los mismos."
+actualizaciones:
+  - fecha: 2027-01-01
+    nudo: limites-barranquilla-puerto-colombia
+    texto: "El 22 de diciembre, por orden del Tribunal Administrativo del Atlántico, Barranquilla recibió la base catastral de unas 1.036 hectáreas en disputa, entre ellas Villa Campestre, según El Heraldo y El Espectador. El alcalde Alejandro Char dice que cobrará allí el predial; el de Puerto Colombia, Plinio Cedeño, responde que la orden solo entrega información y no cambia quién cobra. El límite lo sigue debiendo fijar el Congreso."
 decisiones:
   - nudo: limites-barranquilla-puerto-colombia
     quien: "Congreso (comisiones de ordenamiento territorial)"
     que: "Fijar el límite entre Barranquilla y Puerto Colombia a partir del estudio del IGAC."
     estado: pendiente
-    nota: "La prensa calcula de seis a nueve meses."
-    revisada: 2026-10-04
+    nota: "La prensa calcula de seis a nueve meses. Al 1 de enero de 2027 el Congreso no había decidido. El 22 de diciembre, Barranquilla recibió la base catastral de la zona por orden de un tribunal, de forma provisional, según El Heraldo."
+    revisada: 2027-01-01
 grabado:
   - archivo: "2026-09-29-villa-campestre.webp"
     pie: "Plano de la ciudad de Barranquilla, levantado en 1897"

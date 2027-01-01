@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Otra lectura//Lo que viene//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-09-26-radar-d1@otralectura.co
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Aprobar o no la medida de Lula que prohíbe las apuestas deportivas
+  y los casinos en línea.
+DESCRIPTION:Congreso de Brasil: Aprobar o no la medida de Lula que prohíbe
+  las apuestas deportivas y los casinos en línea.\n\nLo contamos en Otra l
+ ectura\, «EPS deben 58 billones: el pago casi no distingue sanos de enfer
+ mos»: https://otralectura.co/ediciones/2026-09-26-radar.html
+URL:https://otralectura.co/ediciones/2026-09-26-radar.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aprobar o no la medida de Lula que prohíbe las apuestas deport
+ ivas y los casinos en línea.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
